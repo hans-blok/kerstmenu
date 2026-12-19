@@ -30,3 +30,10 @@ build/
 # Notities en drafts
 *.draft.md
 *.wip.md
+
+
+push.bat
+mks.bat
+
+# Gebouwde MkDocs-site
+/site/

@@ -16,29 +16,22 @@ kerstmenu-2025/
 │   └── rolbeschrijvingen/  # Agent rolbeschrijvingen
 ├── templates/               # Templates
 ├── scripts/                 # Scripts en runners
-├── .github/
-│   └── prompts/            # Agent prompts
+├── .claude/
+│   └── agents/             # Claude Code-agents
 └── temp/                    # Tijdelijke context (niet in git)
 ```
 
 ## Agents
 
-### Moeder (kerstmenu-2025.moeder)
-Git en GitHub expert + workspace ordening
+De agents zijn Claude Code-agents in `.claude/agents/`. Elke agent schrijft zijn resultaten in `artefacten/<jaar>/`, het jaar van het kerstfeest.
 
-**Gebruik**:
-```
-@github /moeder Richt workspace in volgens standaard
-@github /moeder Valideer markdown formatting
-```
+- [`chef-kok`](.claude/agents/chef-kok.md) – ontwerpt het menu en de gerechten (idee, componenten, standaardtechniek).
+- [`sous-chef`](.claude/agents/sous-chef.md) – werkt een ontwerp uit tot een recept met hoeveelheden en stappen.
+- [`inkoop-planner`](.claude/agents/inkoop-planner.md) – maakt boodschappenlijsten (vooraf en vers) uit de recepten.
+- [`wine-pairing-curator`](.claude/agents/wine-pairing-curator.md) – geeft wijnadvies per gang.
+- [`menukaart-schrijver`](.claude/agents/menukaart-schrijver.md) – schrijft de menukaart voor de gasten.
 
-### Rolbeschrijver (kerstmenu-2025.rolbeschrijver)
-Specialist in agent documentatie
-
-**Gebruik**:
-```
-@github /rolbeschrijver agent-naam=mijn-agent doel="..." domein="..."
-```
+Nieuwe agents maak of wijzig je met de gedeelde agent `agent-smid`.
 
 ## Menu en Recepten
 
@@ -50,19 +43,9 @@ De uitgewerkte recepten van de sous-chef zijn te vinden in:
 
 ## Nieuwe Agent Toevoegen
 
-```bash
-# 1. Maak rolbeschrijving met rolbeschrijver agent
-@github /rolbeschrijver agent-naam=mijn-agent doel="Korte omschrijving" domein="kennisgebied"
-
-# 2. Genereer agent skeletons (prompt + runner)
-python scripts/create-agent.py mijn-agent
-
-# 3. Vul prompt contract in
-# Edit: .github/prompts/mijn-agent.prompt.md
-
-# 4. Test agent
-@github /mijn-agent [opdracht]
-```
+Vraag in Claude Code aan de agent `agent-smid` om een agent te maken of aan te passen, bijvoorbeeld:
+"maak een agent die de tafelschikking voorbereidt". De agent-smid schrijft de definitie in
+`.claude/agents/<naam>.md` volgens het agenttemplate en zet de agent in de lijst hierboven.
 
 ## Governance
 

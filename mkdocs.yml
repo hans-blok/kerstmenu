@@ -1,0 +1,71 @@
+# MkDocs-configuratie — Kerstmenu 2026
+# Opmaak overgenomen van de referentiesite in entoli-claude-agents.
+# De inhoud komt uit artefacten/; thema-aanpassingen, assets en stylesheet staan in overrides/.
+# Lokaal bekijken: python -m mkdocs serve -a 127.0.0.1:8000
+
+site_name: "Kerstmenu 2026"
+site_description: "De artefacten van het kerstmenu 2026"
+
+docs_dir: "artefacten"
+site_dir: "site"
+
+theme:
+  name: "material"
+  custom_dir: "overrides"
+  language: "nl"
+  features:
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+  palette:
+    primary: "custom"
+    accent: "custom"
+  # Geen webfonts van Google laden: de stylesheet laadt Open Sans zelf uit overrides/assets/fonts/.
+  font: false
+  logo: "assets/favicon.svg"
+  favicon: "assets/favicon-32.png"
+
+extra_css:
+  - stylesheets/site.css
+
+plugins:
+  - search:
+      lang: nl
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+# De nav vult de menubalk onder de kop (overrides/main.html). Secties worden daar platgeslagen.
+nav:
+  - Home: index.md
+  - Recepten:
+      - Voorgerecht: 2026/recept-voorgerecht-kip-mandarijncocktail-2-pers.md
+      - Tussengerecht: 2026/recept-tussengerecht-paddenstoelenbouillon-2-pers.md
+      - Hoofdgerecht: 2026/recept-hoofdgerecht-bloemkoolsteak-au-poivre-2-pers.md
+  - Boodschappen: 2026/boodschappen-kerstmenu-2026-2-pers.md
+
+# Bestanden die niet in de nav staan, geven geen waarschuwing.
+validation:
+  nav:
+    omitted_files: ignore
+
+extra:
+  generator: false

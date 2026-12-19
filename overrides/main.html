@@ -1,0 +1,40 @@
+{#-
+  Gedeelde paginalayout voor alle pagina's van de site.
+  Breidt de basislayout van mkdocs-material uit met de faviconlinks.
+  Alle paden gaan via het filter `url`, zodat ze ook werken onder het
+  projectpad van GitHub Pages (bijvoorbeeld /entoli-claude-agents/agents/...).
+-#}
+{% extends "base.html" %}
+
+{% block extrahead %}
+  <link rel="icon" type="image/svg+xml" href="{{ 'assets/favicon.svg' | url }}">
+  <link rel="apple-touch-icon" href="{{ 'assets/apple-touch-icon.png' | url }}">
+  <meta name="theme-color" content="#C0392B">
+{% endblock %}
+
+{#-
+  Menubalk onder de kop, op elk scherm zichtbaar (de zijbalken zijn verborgen).
+  De items komen uit `nav` in mkdocs.yml; een sectie wordt platgeslagen tot losse items.
+-#}
+{% macro menu_item(item) %}
+  <li class="km-menu__item">
+    <a href="{{ item.url | url }}"
+       class="km-menu__link{% if item.active %} km-menu__link--active{% endif %}"
+       {% if item.active %}aria-current="page"{% endif %}>{{ item.title }}</a>
+  </li>
+{% endmacro %}
+
+{% block tabs %}
+  {#- Op de homepage krijgt de menubalk een extra klasse; de stylesheet geeft de pagina dan de textuur. -#}
+  <nav class="km-menu{% if page and page.is_homepage %} km-menu--home{% endif %}" aria-label="Menu">
+    <ul class="km-menu__list md-grid">
+      {% for item in nav %}
+        {% if item.children %}
+          {% for child in item.children %}{{ menu_item(child) }}{% endfor %}
+        {% else %}
+          {{ menu_item(item) }}
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </nav>
+{% endblock %}
