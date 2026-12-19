@@ -17,13 +17,13 @@ Sla, vegan kip, mandarijn en een frisse kerriesaus. Romig, fris-zoet en krokant.
 
 ## Tussengerecht
 
-**Warme champignonbouillon**  
-Een klein kopje hete bouillon van bruin gebakken champignons, met knapperige ui en bieslook.
+**Warme champignonsoep**  
+Een klein kopje hete soep van bruin gebakken champignons, met knapperige ui en bieslook.
 
 ## Hoofdgerecht
 
 **Bloemkoolsteak au poivre**  
-Een dikke plak bloemkool als kerstbiefstuk, met zijdezachte puree, pepersaus, hazelnoot en waterkers.
+Een dikke plak bloemkool als kerstbiefstuk, met zijdezachte puree, pepersaus en hazelnoot. Ernaast glanzende bietjes met granaatappel en waterkers.
 
 ## Dessert
 
