@@ -58,9 +58,16 @@ nav:
   - Home: index.md
   - Recepten:
       - Voorgerecht: 2026/recept-voorgerecht-kip-mandarijncocktail-2-pers.md
-      - Tussengerecht: 2026/recept-tussengerecht-paddenstoelenbouillon-2-pers.md
+      - Tussengerecht: 2026/recept-tussengerecht-champignonbouillon-2-pers.md
       - Hoofdgerecht: 2026/recept-hoofdgerecht-bloemkoolsteak-au-poivre-2-pers.md
-  - Boodschappen: 2026/boodschappen-kerstmenu-2026-2-pers.md
+  - Recepten voor zes:
+      - Voorgerecht: 2026/recept-voorgerecht-kip-mandarijncocktail-6-pers.md
+      - Tussengerecht: 2026/recept-tussengerecht-champignonbouillon-6-pers.md
+      - Hoofdgerecht: 2026/recept-hoofdgerecht-bloemkoolsteak-au-poivre-6-pers.md
+  - Boodschappen:
+      - Zes personen: 2026/boodschappen-kerstmenu-2026-6-pers.md
+      - Twee personen: 2026/boodschappen-kerstmenu-2026-2-pers.md
+      - Oefendiner: 2026/boodschappen-oefendiner-2-pers.md
 
 # Bestanden die niet in de nav staan, geven geen waarschuwing.
 validation:

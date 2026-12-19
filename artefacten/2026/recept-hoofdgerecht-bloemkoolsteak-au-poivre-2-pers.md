@@ -22,10 +22,10 @@ Je werkt op vier momenten:
 **Allergenen en dieet**
 
 - **Bevat**: noten (hazelnoot), soja (witte miso; soja-kookroom of sojamelk als je die kiest).
-- **Kan bevatten, controleer het etiket**: gluten (sommige witte miso wordt met gerst gemaakt; havermelk en haverroom zijn alleen glutenvrij als dat erop staat), sulfiet (soms in cognac en in kappertjes of peperkorrels op pekel), selderij (in veel bouillonblokjes).
+- **Kan bevatten, controleer het etiket**: selderij (in veel bouillonblokjes en -poeders), gluten (sommige witte miso wordt met gerst gemaakt; sommige bouillonblokjes bevatten tarwe; havermelk en haverroom zijn alleen glutenvrij als dat erop staat), sulfiet (soms in cognac en in kappertjes of peperkorrels op pekel).
 - **Vegan**: alleen als je dit controleert:
     - Sommige margarine en "plantaardige boter" bevat karnemelk of wei. Kies een product waarop "vegan" of "100% plantaardig" staat.
-    - Kies een vegan bouillonblokje of -poeder.
+    - Sommige bouillonblokjes en -poeders bevatten vet of smaakstoffen van dieren. Kies een product waarop "vegan" staat.
 
 ---
 
@@ -37,7 +37,7 @@ Je werkt op vier momenten:
     2. Snijd één sjalot (ongeveer 30 g) heel fijn en weeg 10 g vegan boter af.
     3. Laat 1 el (10 g) groene peperkorrels op pekel uitlekken. Kneus ze grof: druk ze plat in de vijzel of met de bodem van een steelpan.
     4. Meet 2 el (30 ml) cognac af. Geen cognac in huis? Neem 2 el brandewijn, of laat hem weg en voeg een paar druppels citroensap toe.
-    5. Meet 100 ml vegan groentebouillon af. Heb je de paddenstoelenbouillon van het tussengerecht al gemaakt, neem dan die: dat geeft extra diepte.
+    5. Meet 100 ml water af en breng het aan de kook (waterkoker of pannetje). Weeg 2 g vegan bouillonpoeder af (ongeveer ½ tl), of een vijfde van een vegan bouillonblokje van 10 g. Dat is de verhouding van de meeste merken: 10 g op 500 ml water. Staat er op jouw verpakking iets anders, volg dan de verpakking voor 100 ml.
     6. Meet 125 ml vegan kookroom (haver of soja) af en zet 1 tl (5 g) witte miso en een beetje zout klaar.
     7. Weeg 25 g hazelnoten zonder vel af.
 
@@ -45,8 +45,8 @@ Je werkt op vier momenten:
 
     1. **Pepersaus maken.** Smelt de vegan boter (10 g) in het steelpannetje op middelhoog vuur. Fruit de sjalot (één, fijn) drie minuten, tot hij zacht en glazig is, niet bruin. Voeg de gekneusde peperkorrels (1 el) toe en bak één minuut mee.
     2. Giet de cognac (2 el) erbij en laat hem één minuut flink koken, tot de scherpe alcoholgeur weg is. Steek hem niet aan: dat is thuis niet nodig en niet veilig.
-    3. Giet de groentebouillon (100 ml) erbij en laat vijf minuten koken, tot er ongeveer de helft over is.
-    4. Voeg de vegan kookroom (125 ml) toe en laat vier tot vijf minuten zacht inkoken. Hij is klaar als hij de achterkant van een lepel net bedekt. Zet het vuur uit en roer de witte miso (1 tl) erdoor. Proef en voeg zout toe als het nodig is (de miso is al zout). Laat afkoelen en bewaar de saus afgedekt in de koelkast. Hij blijft drie dagen goed.
+    3. Los het bouillonpoeder (2 g) of het stukje blokje op in het hete water (100 ml). Roer tot er geen klontjes meer zijn. Giet de bouillon erbij en laat vijf minuten koken, tot er ongeveer de helft over is.
+    4. Voeg de vegan kookroom (125 ml) toe en laat vier tot vijf minuten zacht inkoken. Hij is klaar als hij de achterkant van een lepel net bedekt. Zet het vuur uit en roer de witte miso (1 tl) erdoor. Proef nu pas en voeg zout toe als het nodig is: de bouillon, de miso en de kappertjes (die komen later bij de steaks) zijn alle drie zout, dus ga voorzichtig. Laat afkoelen en bewaar de saus afgedekt in de koelkast. Hij blijft drie dagen goed.
     5. **Hazelnoten roosteren.** Rooster de hazelnoten (25 g) in de droge koekenpan op middelhoog vuur vijf tot zes minuten, tot ze goudbruin zijn en lekker ruiken. Laat ze op het bord afkoelen en bewaar ze heel in het luchtdichte bakje, buiten de koelkast.
 
 ---
@@ -107,7 +107,7 @@ Je werkt op vier momenten:
 
     ### 5.2 Bereiding
 
-    1. **Saus opwarmen.** Warm de pepersaus zacht op in het steelpannetje. Te dik? Roer er een scheutje water of bouillon door.
+    1. **Saus opwarmen.** Warm de pepersaus zacht op in het steelpannetje. Te dik? Roer er een scheutje water door.
     2. **Steaks bakken.** Verhit de zonnebloemolie (2 el) in de grote koekenpan op hoog vuur, tot de olie glinstert en net begint te walmen. Leg de twee steaks voorzichtig in de pan. Bak ze vier minuten zonder te verschuiven, tot de onderkant diepbruin is. Keer ze voorzichtig met een brede spatel en bak de andere kant drie minuten. Passen ze niet samen in de pan? Bak ze één voor één en zet de eerste in de warme oven.
     3. **Arroseren.** Zet het vuur middelhoog. Voeg de vegan boter (30 g), de tijm (twee takjes) en de kappertjes (1 el) toe. Kantel de pan een beetje, zodat de schuimende boter zich aan één kant verzamelt. Schep die boter twee minuten steeds met een lepel over de steaks. Dat heet **arroseren**. De korst moet donker goudbruin zijn, bijna gekaramelliseerd. Bleek is niet goed genoeg.
     4. **Waterkers aanmaken.** Hussel de waterkers (40 g) in de kom met de olijfolie (1 tl), het citroensap (1 tl) en een snufje zout. Doe dit pas nu, anders wordt hij slap.
