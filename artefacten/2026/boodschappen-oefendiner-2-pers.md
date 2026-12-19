@@ -1,12 +1,12 @@
-# Boodschappen oefendiner, twee personen
+# Boodschappen oefendiner, twee personen (lijst 19 december)
 
-**Dit is een aparte lijst voor de oefenronde. Het is niet de lijst voor het diner van 24 december.** Die lijst staat in `boodschappen-kerstmenu-2026-2-pers.md`. Gebruik die niet voor het oefenen, en deze lijst niet voor 24 december.
+**Dit is de lijst van 19 december.** Je koopt vandaag alles voor het oefenen **en** alles voor het diner van 24 december dat wekenlang goed blijft. Bij die producten staat de hoeveelheid voor beide samen. Wat voor het diner nog vers moet, koop je op 23 en 24 december. Dat staat in `boodschappen-kerstmenu-2026-2-pers.md`.
 
 Je koopt alles in één keer, vandaag, 19 december 2026, bij de Albert Heijn aan de Steenstraat in Wijk bij Duurstede. De lijst volgt de looproute: groente en fruit, gekoeld, brood en banket, middenpaden, dranken en kassa.
 
 Zout, peper en water heb je in huis. Veertien andere producten heb je ook al in huis (zie "Al in huis"). Die staan niet op de koopregels. Staat er op de koopregels iets dat je toch al hebt? Streep het dan door.
 
-Alle hoeveelheden komen uit de drie recepten (zie onderaan). Het oefenen is een samentrekking van het werk uit de recepten. Daardoor kopen en gebruiken we geen extra spullen.
+Alle hoeveelheden komen uit de drie recepten (zie onderaan). Bij de gemarkeerde producten (**oefenen + diner**) staat het totaal: de oefenronde plus het diner van 24 december. De champignons, little gem, bosui, koriander, bieslook, peterselie, waterkers, bloemkool, tijm en kipstukjes voor het diner koop je later vers.
 
 ---
 
@@ -62,10 +62,10 @@ Het recept verdeelt het werk over een paar dagen. Voor het oefenen doe je het mo
 | Waterkers | koelkast, in het bakje, bovenop een laagje droog keukenpapier. Niet wassen | Wordt snel slap. Kies het bakje met de langste houdbaarheidsdatum. Was en maak hem pas morgen vlak voor het eten aan |
 | Platte peterselie | koelkast, in het bakje of met de stelen in een glaasje water | Hakken doe je morgen |
 | Verse tijm (zes takjes voor morgen) | koelkast, in het bakje of in vochtig keukenpapier | Vier takjes gebruik je vandaag |
-| Vegan kookroom | koelkast | Controleer de houdbaarheidsdatum: moet na 20 december liggen |
+| Vegan kookroom | 250 ml | Controleer de houdbaarheidsdatum: moet na 20 december liggen Eén pak van 250 ml, of twee kleine. **(oefenen + diner)** |
 | Kappertjes, peperkorrels | open potje in de koelkast | Pas morgen open als je ze nodig hebt |
 | Kruimige aardappels en knoflook | koel, donker en droog. Niet in de koelkast | Aardappels worden in de koelkast zoet |
-| Citroen | op het aanrecht of in de koelkast | Je gebruikt morgen de rasp en 1 tl sap |
+| Citroen | circa 240 g | Je gebruikt morgen de rasp en 1 tl sap Twee citroenen, liefst onbespoten. **(oefenen + diner)** |
 
 ---
 
@@ -79,17 +79,17 @@ Het recept verdeelt het werk over een paar dagen. Voor het oefenen doe je het mo
 |---|---|---|---|
 | Champignons, liefst bruine | 840 g | tussengerecht | bijvoorbeeld vier bakjes van circa 250 g, dat is iets te veel. 800 g voor de bouillon en 40 g (twee champignons) voor de rauwe plakjes. Kies stevige, droge champignons zonder slijmerige plekken. Niet wassen. Alles gaat vandaag op |
 | Little gem | 100 g | voorgerecht | één kropje. Gebruik hem vandaag |
-| Mandarijnen | circa 320 g | voorgerecht | vier mandarijnen. Van twee rasp je de schil, dus kies liefst onbespoten |
-| Limoen | circa 70 g | voorgerecht | één limoen. Je gebruikt een halve |
-| Verse gember | 5 g | voorgerecht | een stukje van 2 cm |
+| Mandarijnen | circa 640 g | voorgerecht | vier mandarijnen. Van twee rasp je de schil, dus kies liefst onbespoten Acht mandarijnen: vier voor het oefenen, vier voor het diner. **(oefenen + diner)** |
+| Limoen | één limoen (circa 70 g) | voorgerecht | één limoen. Je gebruikt een halve Een halve voor het oefenen, een halve voor het diner. **(oefenen + diner)** |
+| Verse gember | 10 g | voorgerecht | een stukje van 2 cm Een stuk van 4 cm. **(oefenen + diner)** |
 | Bosui | één stengel | voorgerecht | één bosje |
 | Verse koriander | 5 g | voorgerecht | één bakje of bosje. Lust iemand geen koriander? Neem dan 5 g bieslook extra |
 | Bieslook | 6 g | tussengerecht | één potje of bakje |
-| Rode ui | 40 g | voorgerecht | één rode ui (circa 100 g). Je gebruikt een halve |
-| Ui | 120 g | tussengerecht | één gele ui |
-| Sjalot | 30 g | hoofdgerecht | één sjalot, voor de pepersaus |
-| Knoflook | circa 70 g | alle drie | twee bollen. Je gebruikt één hele bol (geroosterd) en zes teentjes van de andere: twee voor de knoflookboter, een half voor de gremolata en drie voor de bouillon. Het gewicht is een schatting |
-| Kruimige aardappels | 500 g | hoofdgerecht | bijvoorbeeld Bintje of Agria, circa vijf middelgrote. Koel en donker bewaren |
+| Rode ui | 80 g | voorgerecht | één rode ui (circa 100 g). Je gebruikt een halve Twee rode uien (circa 200 g), je gebruikt twee halve. **(oefenen + diner)** |
+| Ui | 240 g | tussengerecht | één gele ui Twee gele uien. **(oefenen + diner)** |
+| Sjalot | 60 g | hoofdgerecht | één sjalot, voor de pepersaus Twee sjalotten. **(oefenen + diner)** |
+| Knoflook | circa 140 g | alle drie | twee bollen. Je gebruikt één hele bol (geroosterd) en zes teentjes van de andere: twee voor de knoflookboter, een half voor de gremolata en drie voor de bouillon. Het gewicht is een schatting Vier bollen. Voor het diner komen er een hele bol en zes teentjes bij, net als bij het oefenen. **(oefenen + diner)** |
+| Kruimige aardappels | 1000 g | hoofdgerecht | bijvoorbeeld Bintje of Agria, circa vijf middelgrote. Koel en donker bewaren Circa tien middelgrote. **(oefenen + diner)** |
 | Verse tijm | tien takjes | tussen- en hoofdgerecht | één bakje (circa 10 g). Vier takjes voor de bouillon vandaag, vier voor de bloemkool en twee voor de steaks morgen |
 | Platte peterselie | 10 g | hoofdgerecht | één bosje of bakje |
 | Citroen | circa 120 g | hoofdgerecht | één citroen, liefst onbespoten. Je gebruikt de rasp van een halve en 1 tl sap |
@@ -111,17 +111,17 @@ Niets nodig.
 
 | Wat | Hoeveelheid | Voor welk gerecht | Kopen en tips |
 |---|---|---|---|
-| Sesamzaad | 3 g (1 tl) | voorgerecht | één klein potje of zakje |
-| Chilivlokken | een snufje | voorgerecht | één klein potje |
-| Vegan bouillonpoeder of -blokjes | 2 g | hoofdgerecht | het kleinste pak. Je hebt 2 g poeder (circa ½ tl) nodig, of een vijfde van een blokje van 10 g, opgelost in 100 ml water. **Controleer dat er "vegan" staat.** Kijk ook op selderij en tarwe |
-| Kappertjes | 10 g (uitgelekt) | hoofdgerecht | het kleinste potje |
-| Groene peperkorrels op pekel | 10 g (uitgelekt) | hoofdgerecht | het kleinste potje |
+| Sesamzaad | 6 g (2 tl) | voorgerecht | één klein potje of zakje Eén klein potje. **(oefenen + diner)** |
+| Chilivlokken | twee snufjes | voorgerecht | één klein potje Eén klein potje. **(oefenen + diner)** |
+| Vegan bouillonpoeder of -blokjes | 4 g | hoofdgerecht | het kleinste pak. Je hebt 2 g poeder (circa ½ tl) nodig, of een vijfde van een blokje van 10 g, opgelost in 100 ml water. **Controleer dat er "vegan" staat.** Kijk ook op selderij en tarwe Eén klein pak. **(oefenen + diner)** |
+| Kappertjes | 20 g (uitgelekt) | hoofdgerecht | het kleinste potje Eén klein potje. **(oefenen + diner)** |
+| Groene peperkorrels op pekel | 20 g (uitgelekt) | hoofdgerecht | het kleinste potje Eén klein potje. **(oefenen + diner)** |
 
 ### 5. Dranken en kassa
 
 | Wat | Hoeveelheid | Voor welk gerecht | Kopen en tips |
 |---|---|---|---|
-| Cognac | 30 ml | hoofdgerecht | het kleinste flesje. Geen cognac? Brandewijn kan ook |
+| Cognac | 60 ml | hoofdgerecht | het kleinste flesje. Geen cognac? Brandewijn kan ook Eén klein flesje. **(oefenen + diner)** |
 
 ---
 
@@ -149,4 +149,4 @@ Verandert een recept? Controleer dan ook deze lijst.
 - **Tijd morgen:** de bloemkool heeft ongeveer twee uur garen en daarna minstens drie uur afkoelen nodig. Start morgen dus vroeg met het hoofdgerecht. Wil je liever op één avond oefenen, dan kun je de bloemkool ook vandaag garen. Dat staat zo niet in de opdracht, dus ik heb het niet ingepland.
 - **Schattingen:** de recepten geven geen gewicht voor de mandarijnen en de knoflookbollen. De waarden komen uit de lijst voor 24 december.
 - **Vegan boter:** samen nodig is 220 g. Heb je minder, koop dan een extra tub, met "vegan" of "100% plantaardig" op de verpakking.
-- **Dubbel kopen:** kappertjes, peperkorrels, sesamzaad, chilivlokken en bouillon staan ook op de lijst van 24 december. Het kleinste potje of pak is vaak genoeg voor beide rondes. Kijk of de inhoud reikt (kappertjes en peperkorrels samen 20 g uitgelekt) en koop dan één keer.
+- **Niet dubbel kopen:** de producten met **oefenen + diner** staan ook onder "Boodschappen vooraf" in `boodschappen-kerstmenu-2026-2-pers.md`. Koop ze één keer, met de hoeveelheid van deze lijst. Kijk of de inhoud van het kleinste potje reikt (kappertjes en peperkorrels samen 20 g uitgelekt).

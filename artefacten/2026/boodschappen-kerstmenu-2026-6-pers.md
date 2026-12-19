@@ -1,6 +1,6 @@
 # Boodschappen kerstmenu 2026, zes personen
 
-Je gaat naar de Albert Heijn aan de Steenstraat in Wijk bij Duurstede. Je doet de boodschappen in twee rondes: eerst wat houdbaar is, later wat vers moet zijn. Elke lijst volgt de looproute door de winkel.
+Je gaat naar de Albert Heijn aan de Steenstraat in Wijk bij Duurstede. Je doet de boodschappen in drie rondes: vandaag wat wekenlang goed blijft, op 23 december wat vers moet zijn voor de bereiding, en op 24 december wat het verst van het fornuis moet zijn en het meest van versheid afhangt. Elke lijst volgt de looproute door de winkel.
 
 Het kerstdiner is op 24 december 2026, voor zes personen en vegan. Is het diner op een andere dag, dan schuiven de koopdata mee.
 
@@ -12,15 +12,15 @@ Alle hoeveelheden zijn precies wat de recepten nodig hebben. Bij elke regel staa
 
 | Datum | Boodschappen | Bereiden |
 |---|---|---|
-| Uiterlijk 20 december | **Koop "Boodschappen vooraf"** (houdbaar). Controleer ook de voorraad onder "Al in huis" | |
+| 19 december (vandaag) | **Koop "Boodschappen vooraf"** (houdbaar: uien, aardappels, citrus, gember en de rest van de droogwaren). Controleer ook de voorraad onder "Al in huis" | |
 | 21 december | | Voorgerecht: rode ui inleggen en de cashew-sesamcrunch roosteren (ongeveer dertig minuten) |
 | 22 december | | Hoofdgerecht: pepersaus maken en hazelnoten roosteren (ongeveer vijftig minuten). Het recept zegt dat de saus drie dagen goed blijft. Maak hem daarom op 22 december en niet op 21 december, dan is hij op 24 december twee dagen oud |
-| 23 december (ochtend) | **Koop "Boodschappen vers"** | Voorgerecht: saus en glans maken, kip bakken in drie porties, mandarijnpartjes snijden (ongeveer een uur en een kwartier). Hoofdgerecht: drie bloemkolen insmeren en garen (ongeveer een half uur werk en twee uur en een kwartier in de oven), dan een half uur afkoelen en minstens vier uur in de koelkast. Daarna de steaks snijden. Begin dus in de middag |
-| 24 december (ochtend, alleen als het uitkomt) | Koop dan nu de champignons, waterkers, peterselie, bieslook, koriander, little gem en bosui. Dat is het verst van het fornuis en het beste voor de versheid | |
+| 23 december (ochtend) | **Koop "Boodschappen vers"** (bloemkool, kip, tijm) | Voorgerecht: saus en glans maken, kip bakken in drie porties, mandarijnpartjes snijden (ongeveer een uur en een kwartier). Hoofdgerecht: drie bloemkolen insmeren en garen (ongeveer een half uur werk en twee uur en een kwartier in de oven), dan een half uur afkoelen en minstens vier uur in de koelkast. Daarna de steaks snijden. Begin dus in de middag |
+| 24 december (ochtend) | **Koop "Boodschappen 24 december"**: champignons, waterkers, peterselie, bieslook, koriander, little gem en bosui. Zo zijn ze zo vers mogelijk | |
 | 24 december, middag | | Tussengerecht: champignonbouillon maken (ongeveer vier en een half uur, met bakken, trekken en afkoelen). Hoofdgerecht: puree, roosjes en blaadjes roosteren, gremolata maken en alles warm zetten (ongeveer anderhalf uur). Voorgerecht: niets meer te doen |
 | 24 december, avond | | Voorgerecht: bosui, koriander en little gem snijden, glazen vullen (ongeveer twintig minuten). Tussengerecht: bouillon opwarmen en serveren (ongeveer 25 minuten). Hoofdgerecht: steaks bakken in twee rondes, waterkers aanmaken en serveren (ongeveer veertig minuten) |
 
-De middag van 24 december is vol. De bouillon blijft volgens het recept tot drie dagen goed. Wil je die middag ontlasten, maak de bouillon dan op 23 december en koop de champignons dan in de ochtend van 23 december.
+De middag van 24 december is vol. De bouillon blijft volgens het recept tot drie dagen goed. Wil je die middag ontlasten, maak de bouillon dan op 23 december en koop de champignons dan in de ochtend van 23 december (dan staan ze ook in "Boodschappen vers").
 
 ---
 
@@ -53,7 +53,7 @@ Controleer de houdbaarheidsdatum van de boter, de sojamelk en de miso: die moet 
 
 ## Boodschappen vooraf (houdbaar)
 
-**Koop op 19 of 20 december, uiterlijk op 20 december.** De eerste bereidingen zijn op 21 december (ui inleggen, crunch roosteren) en 22 december (pepersaus). Je hebt deze spullen dus uiterlijk op 20 december nodig. De uien, aardappels en het meeste andere blijven wekenlang goed, dus je kunt alles in één keer meenemen.
+**Koop vandaag, 19 december.** De eerste bereidingen zijn op 21 december (ui inleggen, crunch roosteren) en 22 december (pepersaus). Je hebt deze spullen dus uiterlijk op 20 december nodig. De uien, aardappels, citrusvruchten, gember en het meeste andere blijven wekenlang goed.
 
 ### 1. Groente en fruit
 
@@ -64,6 +64,10 @@ Controleer de houdbaarheidsdatum van de boter, de sojamelk en de miso: die moet 
 | Sjalot | 90 g | drie sjalotten, voor de pepersaus |
 | Knoflook | circa 210 g | vijf bollen (circa 250 g). Je gebruikt drie hele bollen (geroosterd bij de bloemkool) en veertien en een half teentje van de andere twee: zeven voor de bouillon, zes voor de knoflookboter en anderhalf voor de gremolata. Kies stevige, droge bollen |
 | Kruimige aardappels | 1500 g | bijvoorbeeld Bintje of Agria, circa vijftien middelgrote. Bewaar ze koel en donker, niet in de koelkast. Schil ze pas op 24 december |
+| Mandarijnen | circa 960 g (twaalf mandarijnen) | zes voor rasp en sap, zes voor de partjes. Kies liefst onbespoten mandarijnen, want je rasp de schil. Koop er een of twee extra: heb je te weinig sap, dan pers je er nog een uit. Nodig op 23 december. Mandarijnen blijven weken goed op een koele plek |
+| Limoen | circa 70 g | één limoen. Je gebruikt een halve |
+| Citroen | circa 240 g | twee citroenen, liefst onbespoten. Je gebruikt de rasp van anderhalve en het sap van een halve. Nodig op 24 december |
+| Verse gember | 15 g | een stukje van circa 6 cm. Kies een stevig stuk met een gladde schil |
 
 ### 2. Gekoeld
 
@@ -91,25 +95,14 @@ Controleer de houdbaarheidsdatum van de boter, de sojamelk en de miso: die moet 
 
 ## Boodschappen vers
 
-**Koop op 23 december, in de ochtend.** Op 23 december bak je de kip, maak je de mandarijnpartjes en gaar je de bloemkool. Koop alles dus uiterlijk die dag. Kun je op 24 december nog even naar de winkel? Koop dan de champignons, de waterkers, de peterselie, het bieslook, de koriander, de little gem en de bosui op 24 december: ze zijn dan het best en blijven fris en groen.
+**Koop op 23 december, in de ochtend.** Op 23 december bak je de kip, maak je de mandarijnpartjes en gaar je de bloemkool. Koop deze drie dingen dus die dag. De rest van de verse spullen koop je op 24 december (zie "Boodschappen 24 december").
 
 ### 1. Groente en fruit
 
 | Wat | Hoeveelheid | Kopen en tips |
 |---|---|---|
 | Bloemkool, groot, met de blaadjes eraan | circa 3,6 kg (drie bloemkolen van circa 1,2 kg) | drie stevige, witte bloemkolen van ongeveer gelijke grootte, met mooie groene blaadjes. Geen bruine plekken. Ze moeten naast elkaar op een braadslee of bakplaat van circa 40 x 35 cm passen. Kleinere bloemkolen geven kleinere steaks (twee per bloemkool, 2,5 cm dik). Koop liever een vierde als reserve (circa 1,2 kg extra), dan heb je zes mooie steaks als er één tegenvalt. Nodig op 23 december |
-| Mandarijnen | circa 960 g (twaalf mandarijnen) | zes voor rasp en sap, zes voor de partjes. Kies liefst onbespoten mandarijnen, want je rasp de schil. Koop er een of twee extra: heb je te weinig sap, dan pers je er nog een uit. Nodig op 23 december |
-| Limoen | circa 70 g | één limoen. Je gebruikt een halve |
-| Citroen | circa 240 g | twee citroenen, liefst onbespoten. Je gebruikt de rasp van anderhalve en het sap van een halve. Nodig op 24 december |
-| Verse gember | 15 g | een stukje van circa 6 cm. Kies een stevig stuk met een gladde schil |
-| Champignons | 2120 g | liefst bruine. Je hebt 2000 g nodig voor de bouillon (acht porties van 250 g) en 120 g (zes champignons) voor de rauwe plakjes. Koop bijvoorbeeld negen bakjes van circa 250 g (2250 g, 130 g over; die gebruik je in een roerbakgerecht). Kies stevige, droge champignons zonder slijmerige plekken. Bewaar ze in de koelkast, in de verpakking of in een papieren zak. Was ze niet |
-| Little gem | 300 g | drie kropjes. Houd ze in de groentela, dan blijven ze fris |
-| Bosui | circa 45 g (drie stengels) | één bosje. Het gewicht is een schatting |
-| Verse koriander | 15 g | één groot bakje of bosje, of twee kleine bakjes. Lust iemand geen koriander? Neem dan bieslook (15 g extra) |
-| Platte peterselie | 30 g | twee bosjes of bakjes. Hak hem pas op 24 december, dan blijft hij groen |
-| Bieslook | 18 g | twee bakjes of potjes. Je knipt het op 24 december vlak voor het serveren |
 | Verse tijm | 26 g (zesentwintig takjes) | twee bakjes of bosjes, tel de takjes. Je gebruikt twaalf takjes voor de bloemkolen op 23 december, zes voor de steaks en acht voor de champignonbouillon op 24 december. Bewaar de tijm in de koelkast |
-| Waterkers | 120 g | drie bakjes van circa 40 g. Koop dit het liefst op 24 december, want waterkers wordt snel slap. Maak hem pas vlak voor het eten aan |
 
 ### 2. Gekoeld
 
@@ -119,9 +112,27 @@ Controleer de houdbaarheidsdatum van de boter, de sojamelk en de miso: die moet 
 
 ---
 
+## Boodschappen 24 december
+
+**Koop op 24 december, in de ochtend.** Deze producten zijn dan het verst van het fornuis en het beste voor de versheid. De champignons heb je pas 's middags nodig voor de bouillon, de rest 's avonds.
+
+### 1. Groente en fruit
+
+| Wat | Hoeveelheid | Kopen en tips |
+|---|---|---|
+| Champignons | 2120 g | liefst bruine. Je hebt 2000 g nodig voor de bouillon (acht porties van 250 g) en 120 g (zes champignons) voor de rauwe plakjes. Koop bijvoorbeeld negen bakjes van circa 250 g (2250 g, 130 g over; die gebruik je in een roerbakgerecht). Kies stevige, droge champignons zonder slijmerige plekken. Bewaar ze in de koelkast, in de verpakking of in een papieren zak. Was ze niet |
+| Little gem | 300 g | drie kropjes. Houd ze in de groentela, dan blijven ze fris |
+| Bosui | circa 45 g (drie stengels) | één bosje. Het gewicht is een schatting |
+| Verse koriander | 15 g | één groot bakje of bosje, of twee kleine bakjes. Lust iemand geen koriander? Neem dan bieslook (15 g extra) |
+| Platte peterselie | 30 g | twee bosjes of bakjes. Hak hem pas op 24 december, dan blijft hij groen |
+| Bieslook | 18 g | twee bakjes of potjes. Je knipt het op 24 december vlak voor het serveren |
+| Waterkers | 120 g | drie bakjes van circa 40 g. Koop dit het liefst op 24 december, want waterkers wordt snel slap. Maak hem pas vlak voor het eten aan |
+
+---
+
 ## Controle en kwaliteit
 
-- Elk ingrediënt uit de drie recepten staat op precies één plek: óf op één van de twee kooplijsten, óf onder "Al in huis" (of bij zout, peper en water). Niets staat op beide.
+- Elk ingrediënt uit de drie recepten staat op precies één plek: óf op één van de drie kooplijsten, óf onder "Al in huis" (of bij zout, peper en water). Niets staat op beide.
 - Onder "Al in huis" staan veertien producten uit jouw opsomming: vegan boter, sojamelk, vegan mayonaise, ahornsiroop, witte miso, cashewnoten, hazelnoten, kerriepoeder, gebakken uitjes, witte wijnazijn, suiker, sojasaus, zonnebloemolie en olijfolie. De hoeveelheden zijn de som van de regels in de recepten voor zes personen, alleen voor het diner. Of de voorraad echt groot genoeg is, kan ik niet zien: dat controleer jij.
 - Opgetelde hoeveelheden:
     - Vegan boter: 30 + 90 + 120 + 90 = 330 g.

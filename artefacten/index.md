@@ -35,13 +35,13 @@ Voor het diner met zes personen zijn er aparte recepten. De hoeveelheden, pannen
 <div class="agent-list" markdown>
 
 [Boodschappenlijst voor zes personen](2026/boodschappen-kerstmenu-2026-6-pers.md)
-:   Met planning en koopdata. Twee lijsten op volgorde van de looproute: eerst wat houdbaar is, later wat vers moet zijn.
+:   Met planning en koopdata. Drie lijsten op volgorde van de looproute: vandaag wat houdbaar is, op 23 december de bloemkool, tijm en kip, op 24 december de rest.
 
 [Boodschappenlijst voor twee personen](2026/boodschappen-kerstmenu-2026-2-pers.md)
-:   Dezelfde opzet, voor het diner met twee personen.
+:   Dezelfde opzet in drie rondes: vandaag het houdbare, 23 december bloemkool, tijm en kip, 24 december de rest.
 
-[Oefenlijst voor twee personen](2026/boodschappen-oefendiner-2-pers.md)
-:   Alles in één keer kopen om het menu te oefenen: het voor- en tussengerecht op 19 december, het hoofdgerecht op 20 december.
+[Lijst 19 december voor twee personen](2026/boodschappen-oefendiner-2-pers.md)
+:   Alles in één keer kopen: het oefenen én het houdbare voor het diner van 24 december. Het oefenen: het voor- en tussengerecht op 19 december, het hoofdgerecht op 20 december.
 
 </div>
 
