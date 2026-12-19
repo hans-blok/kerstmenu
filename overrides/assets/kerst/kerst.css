@@ -1,0 +1,150 @@
+/* Kersthomepage. Wordt alleen op de homepage geladen (overrides/main.html). */
+
+.kk-hero {
+  --u: clamp(3px, 0.7vw, 11px);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  container-type: inline-size;
+  padding: 7rem 1rem 6.5rem;
+  color: #fff4d6;
+  font-family: var(--ea-sans, "Open Sans", system-ui, sans-serif);
+  background:
+    radial-gradient(ellipse 45% 55% at 50% 58%, rgba(255, 190, 80, 0.20), transparent 70%),
+    radial-gradient(1.2px 1.2px at 8% 12%, #fff 60%, transparent),
+    radial-gradient(1px 1px at 22% 30%, #dfe8ff 60%, transparent),
+    radial-gradient(1.4px 1.4px at 35% 8%, #fff 60%, transparent),
+    radial-gradient(1px 1px at 61% 14%, #fff 60%, transparent),
+    radial-gradient(1.3px 1.3px at 74% 27%, #dfe8ff 60%, transparent),
+    radial-gradient(1px 1px at 90% 10%, #fff 60%, transparent),
+    radial-gradient(1px 1px at 94% 44%, #fff 60%, transparent),
+    radial-gradient(1.2px 1.2px at 4% 52%, #dfe8ff 60%, transparent),
+    linear-gradient(180deg, #050b2a 0%, #0b1a4a 55%, #17336f 100%);
+}
+
+/* Titel */
+.kk-titel {
+  position: absolute;
+  top: 3%;
+  left: 0;
+  right: 0;
+  z-index: 3;
+  margin: 0;
+  text-align: center;
+  font-size: clamp(2.3rem, 5.5vw, 4.2rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  color: #fff4d6;
+  text-shadow: 0 0 12px rgba(255, 207, 90, 0.75), 0 0 34px rgba(255, 170, 60, 0.45);
+}
+
+/* Menukaart, waar eerst de boom stond */
+.kk-kaart { position: relative; z-index: 3; }
+.kk-kaart .menukaart { margin: 0 auto; }
+
+/* De homepage-inhoud staat in de hero; de gewone inhoudskolom blijft leeg. */
+.md-content__inner { margin: 0; padding: 0; }
+.md-content__inner::before { display: none; }
+
+/* Besneeuwde grond */
+.kk-grond {
+  position: absolute;
+  z-index: 2;
+  left: -10%;
+  right: -10%;
+  bottom: -4%;
+  height: 14%;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  background: linear-gradient(180deg, #f4f8ff 0%, #c5d4f0 100%);
+  box-shadow: 0 -6px 30px rgba(180, 205, 255, 0.35);
+}
+
+/* Namen */
+.kk-namen { margin: 0; padding: 0; list-style: none; }
+
+.kk-naam {
+  position: absolute;
+  z-index: 3;
+  left: var(--px);
+  top: var(--py);
+  transform: translate(-50%, -50%);
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+  font-size: clamp(1.6rem, 3.1vw, 2.7rem);
+  font-weight: 700;
+  line-height: 1.1;
+  color: #fff9ea;
+  text-shadow: 0 0 6px var(--glow), 0 0 18px var(--glow), 0 0 32px var(--glow);
+}
+
+.kk-naam__x,
+.kk-naam__tekst { display: block; }
+
+.kk-naam__x {
+  animation: kk-x var(--dx-dur) ease-in-out var(--dl) infinite alternate;
+}
+.kk-naam__tekst {
+  animation:
+    kk-y var(--dy-dur) ease-in-out var(--dl) infinite alternate,
+    kk-draai var(--dr-dur) ease-in-out var(--dl) infinite;
+}
+
+@keyframes kk-x { from { translate: calc(var(--ax) * var(--u) * -1) 0; } to { translate: calc(var(--ax) * var(--u)) 0; } }
+@keyframes kk-y { from { translate: 0 calc(var(--ay) * var(--u) * -1); } to { translate: 0 calc(var(--ay) * var(--u)); } }
+@keyframes kk-draai {
+  0%, 55% { rotate: 0deg; }
+  70%     { rotate: var(--rot); }
+  85%     { rotate: calc(var(--rot) * -0.6); }
+  100%    { rotate: 0deg; }
+}
+
+/* Eigen positie, ritme en gloed per naam (bureaublad en tablet). */
+.kk-naam--1 { --px: 16%; --py: 30%; --glow: #ffcf5a; --ax: 6; --ay: 3; --dx-dur: 7.3s; --dy-dur: 5.1s; --dr-dur: 11s;  --rot: -5deg; --dl: -2s; }
+.kk-naam--2 { --px: 12%; --py: 57%; --glow: #ff8fa3; --ax: 5; --ay: 4; --dx-dur: 6.1s; --dy-dur: 4.3s; --dr-dur: 9s;   --rot: 4deg;  --dl: -5s; }
+.kk-naam--3 { --px: 19%; --py: 82%; --glow: #8ff0c0; --ax: 7; --ay: 2.5; --dx-dur: 8.4s; --dy-dur: 6.2s; --dr-dur: 13s; --rot: -4deg; --dl: -1s; }
+.kk-naam--4 { --px: 84%; --py: 36%; --glow: #8fd0ff; --ax: 5.5; --ay: 3.5; --dx-dur: 6.8s; --dy-dur: 4.8s; --dr-dur: 10s; --rot: 5deg; --dl: -4s; }
+.kk-naam--5 { --px: 88%; --py: 62%; --glow: #ffb067; --ax: 4.5; --ay: 4; --dx-dur: 7.9s; --dy-dur: 5.7s; --dr-dur: 12s;  --rot: -4deg; --dl: -7s; }
+.kk-naam--6 { --px: 81%; --py: 84%; --glow: #c9a7ff; --ax: 6.5; --ay: 3; --dx-dur: 5.9s; --dy-dur: 4.5s; --dr-dur: 8.5s;  --rot: 5deg; --dl: -3s; }
+
+/* Sneeuw (door kerst.js gevuld) */
+.kk-sneeuw { position: absolute; inset: 0; z-index: 2; pointer-events: none; overflow: hidden; }
+.kk-vlok {
+  position: absolute;
+  top: -12px;
+  left: var(--l);
+  width: var(--s);
+  height: var(--s);
+  border-radius: 50%;
+  background: #fff;
+  opacity: var(--o);
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.8);
+  animation: kk-val var(--d) linear var(--dl) infinite;
+}
+@keyframes kk-val {
+  0%   { top: -12px; translate: 0 0; }
+  50%  { top: 50%; translate: var(--w) 0; }
+  100% { top: calc(100% + 12px); translate: 0 0; }
+}
+
+/* Smal scherm: drie namen boven de kaart en drie eronder (boven de sneeuw), compactere beweging. */
+@media (max-width: 56em) {
+  .kk-hero { --u: 2.5px; padding: 9rem 1rem 8rem; }
+  .kk-titel { font-size: clamp(1.9rem, 9vw, 2.4rem); }
+  .kk-grond { height: 3rem; }
+  .kk-naam { font-size: clamp(1.15rem, 5.4vw, 1.6rem); }
+  .kk-naam--1 { --px: 18%; --py: 6.5rem; }
+  .kk-naam--2 { --px: 50%; --py: 6.5rem; }
+  .kk-naam--3 { --px: 82%; --py: 6.5rem; }
+  .kk-naam--4, .kk-naam--5, .kk-naam--6 { top: auto; bottom: 4.5rem; }
+  .kk-naam--4 { --px: 18%; }
+  .kk-naam--5 { --px: 50%; }
+  .kk-naam--6 { --px: 82%; }
+}
+
+/* Weinig beweging gewenst: vaste compositie, geen sneeuw. */
+@media (prefers-reduced-motion: reduce) {
+  .kk-hero *, .kk-hero *::before, .kk-hero *::after { animation: none !important; }
+  .kk-sneeuw { display: none !important; }
+}

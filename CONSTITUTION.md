@@ -33,6 +33,11 @@ Deze constitutie beschrijft waar deze werkruimte voor is en hoe we hier werken. 
 4. Getallen schrijven we voluit, zoals "drie eieren" en "twee uur". Datums en geldbedragen schrijven we in cijfers, zoals 24 december en € 12,50. 
 Grammen van de sous-chef schrijven wel met cijfers, zoals 200 gram en 180 °C 
 5. We spreken de lezer aan met *je* en *jij*.
+6. Het woord "menu" kan twee dingen betekenen. Daarom gebruiken we vaste woorden:
+   - **Menu** (of **kerstmenu**) is de combinatie van gerechten, per gang. Zonder voorvoegsel bedoelen we met "menu" altijd de gerechten.
+   - **Menukaart** is de tekst van het menu voor de gasten aan tafel.
+   - **Menubalk** (of **navigatie**) is het onderdeel van de site waarmee je van pagina naar pagina gaat. Bedoel je de site, schrijf dan nooit alleen "menu".
+   - Is niet duidelijk welke van de twee je bedoelt, vraag het dan na.
 
 ## Artikel 4 — Goede recepten en lijsten
 
@@ -47,7 +52,11 @@ Grammen van de sous-chef schrijven wel met cijfers, zoals 200 gram en 180 °C
 
 ## Artikel 6 — Waar alles staat
 
-1. Resultaten van agents staan in `artefact/{ jaar van kerstfeest}`.
+1. Resultaten van agents staan in `artefacten/<jaar van het kerstfeest>/`, in een map per rol:
+   - `chef-kok/`: ontwerpen van het menu en de menukaart,
+   - `sous-chef/`: recepten, met de planning per moment,
+   - `inkoper/`: boodschappenlijsten,
+   - `dranken/`: wijnadvies.
 3. Werkmateriaal en tijdelijke scripts staan in `temp/`. Dat materiaal telt niet mee als bron en komt niet in git.
 4. Bestandsnamen zijn kleine letters met streepjes, zoals `voorgerecht-spitskool.md`.
 

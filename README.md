@@ -23,7 +23,7 @@ kerstmenu-2025/
 
 ## Agents
 
-De agents zijn Claude Code-agents in `.claude/agents/`. Elke agent schrijft zijn resultaten in `artefacten/<jaar>/`, het jaar van het kerstfeest.
+De agents zijn Claude Code-agents in `.claude/agents/`. Elke agent schrijft zijn resultaten in `artefacten/<jaar>/<rol>/`, het jaar van het kerstfeest en de map van zijn rol (`chef-kok`, `sous-chef`, `inkoper` of `dranken`).
 
 - [`chef-kok`](.claude/agents/chef-kok.md) – ontwerpt het menu en de gerechten (idee, componenten, standaardtechniek).
 - [`sous-chef`](.claude/agents/sous-chef.md) – werkt een ontwerp uit tot een recept met hoeveelheden en stappen.

@@ -10,6 +10,21 @@
   <link rel="icon" type="image/svg+xml" href="{{ 'assets/favicon.svg' | url }}">
   <link rel="apple-touch-icon" href="{{ 'assets/apple-touch-icon.png' | url }}">
   <meta name="theme-color" content="#C0392B">
+  {#- Kersthomepage: stijl alleen op de homepage laden. -#}
+  {% if page and page.is_homepage %}
+  <link rel="stylesheet" href="{{ 'assets/kerst/kerst.css' | url }}">
+  {% endif %}
+  {#- Menukaart: stijl en DM Sans alleen op de homepage en op pagina's met `menukaart: true`. -#}
+  {% if page and (page.is_homepage or (page.meta and page.meta.menukaart)) %}
+  <link rel="stylesheet" href="{{ 'assets/menukaart/menukaart.css' | url }}">
+  {% endif %}
+{% endblock %}
+
+{% block scripts %}
+  {{ super() }}
+  {% if page and page.is_homepage %}
+  <script src="{{ 'assets/kerst/kerst.js' | url }}" defer></script>
+  {% endif %}
 {% endblock %}
 
 {#-
@@ -37,4 +52,15 @@
       {% endfor %}
     </ul>
   </nav>
+{% endblock %}
+
+{#- Op de homepage staat de menukaart in de kersthero; de gewone inhoud blijft dan leeg. -#}
+{% block content %}
+  {% if not (page and page.is_homepage) %}{{ super() }}{% endif %}
+{% endblock %}
+
+{#- Kersthero op de homepage: onder de menukaart, over de volle breedte, boven de voet. -#}
+{% block footer %}
+  {% if page and page.is_homepage %}{% include "partials/kerst-hero.html" %}{% endif %}
+  {{ super() }}
 {% endblock %}

@@ -13,7 +13,7 @@ Een retroklassieker die er weer mag zijn, gevolgd door een helder kopje warmte e
 
 De lijn van het menu is: **van koud en fris, via licht en warm, naar stevig en rijk**. Zo bouw je de avond rustig op en eindig je bij het gerecht waar iedereen op wacht.
 
-**Rust in de keuken.** Bijna alles kun je de dag ervoor of een paar dagen ervoor maken. Op het laatste moment doe je maar drie dingen: de glazen vullen, de bouillon opwarmen en de bloemkool een korst geven.
+**Rust in de keuken.** Bijna alles kun je de dag ervoor of een paar dagen ervoor maken. Op het laatste moment doe je maar vier dingen: de glazen vullen, de bouillon opwarmen, de bloemkool een korst geven en de bietjes glaceren.
 
 **De lage-temperatuuroven** doet het zware werk. Hij gaart de bloemkool langzaam en gelijkmatig. Op de avond zelf houdt hij de puree warm en verwarmt hij de borden en kopjes.
 
@@ -91,8 +91,11 @@ De bloemkool die jullie laatst aten, maar dan als echte kerstbiefstuk. Een dikke
 |---|---|---|
 | **Warm / hartig** | Bloemkoolsteak. Romige pepersaus van groene peperkorrels, sjalot, cognac en vegan kookroom, met een beetje witte miso voor diepte | Zie de techniek hieronder. De saus moet romig zijn, scherp van de peper en net niet te dik. |
 | **Krokant** | Gremolata van geroosterde hazelnoten, peterselie, citroenrasp en knoflook. De buitenste blaadjes van de bloemkool, geroosterd | Gremolata is een grof gehakt mengsel dat je over het gerecht strooit. De blaadjes rooster je tot de randen krokant en bruin zijn. |
-| **Zuur** | Kappertjes in de bruine boter. De citroenrasp in de gremolata | De kappertjes bak je even mee in de vegan boter waarmee je de bloemkool begiet. |
-| **Groen / bitter** | Waterkers met een beetje olijfolie en citroen | Rauw, pittig en fris. Het snijdt door de room en de boter heen. |
+| **Zuur** | Kappertjes in de bruine boter. De citroenrasp in de gremolata. Granaatappelpitjes bij de bietjes | De kappertjes bak je even mee in de vegan boter waarmee je de bloemkool begiet. De pitjes haal je los uit de granaatappel en ze blijven rauw. Ze knappen tussen je tanden en geven een frisse, licht zure steek. |
+| **Zoet / aards (nieuw)** | Geglaceerde bietjes | Gaar de bietjes zacht in de oven of garingsoven. Glaceer ze daarna kort in een pan met een scheutje azijn en een beetje zoet, tot ze glanzen en een lichte, plakkerige laag hebben. Ze moeten zacht zijn, maar nog netjes in vorm. |
+| **Groen / bitter** | Waterkers met een beetje olijfolie en citroen | Rauw, pittig en fris. Het snijdt door de room en de boter heen. De waterkers komt samen met de bietjes en de granaatappel op het bord. |
+
+**De bietjes met granaatappel en waterkers** zijn één kleine salade-achtige schaal naast de steak. Ze doen drie dingen. De **bietjes** geven aardse zoetheid en een diepe, rode kleur. De **granaatappel** zorgt voor een zuur, knapperig contrast en een feestelijk tintje: rood en groen bij de witte puree en de bruine steak. De **waterkers** geeft peper en frisheid. Zo krijgt het rijke gerecht een lichte kant.
 
 ### De techniek met de lage-temperatuuroven
 
@@ -113,14 +116,14 @@ Wil je toch liever gebakken aardappeltjes? Kies dan krieltjes die je de dag ervo
 
 ### Op het bord
 
-Een lepel puree en daar half tegenaan de bloemkoolsteak. De pepersaus giet je ernaast of serveer je apart in een kannetje, zodat de korst knapperig blijft. Daarop de gremolata en de krokante blaadjes. Een toef waterkers ernaast.
+Een lepel puree en daar half tegenaan de bloemkoolsteak. De pepersaus giet je ernaast of serveer je apart in een kannetje, zodat de korst knapperig blijft. Daarop de gremolata en de krokante blaadjes. Ernaast de glanzende bietjes, met de granaatappelpitjes erover en een toef waterkers erbovenop. Zo ligt het rood van de bietjes en de granaatappel tegen het bruin van de steak en het wit van de puree.
 
 ### Vooraf klaarzetten
 
 - **Een paar dagen ervoor**: de pepersaus maken. Die kun je goed opwarmen. De hazelnoten roosteren.
-- **De dag ervoor**: de bloemkool garen in de lage-temperatuuroven, laten afkoelen en in steaks snijden.
-- **Op de dag zelf**: de puree maken en warm houden in de oven. De gremolata maken (de peterselie pas op de dag zelf hakken, dan blijft hij groen).
-- **Vlak voor het eten**: de steaks bakken en arroseren, de saus opwarmen en de waterkers aanmaken.
+- **De dag ervoor**: de bloemkool garen in de lage-temperatuuroven, laten afkoelen en in steaks snijden. De bietjes gaar maken, pellen en afgedekt in de koelkast zetten.
+- **Op de dag zelf**: de puree maken en warm houden in de oven. De gremolata maken (de peterselie pas op de dag zelf hakken, dan blijft hij groen). De granaatappelpitjes losmaken en koud bewaren.
+- **Vlak voor het eten**: de steaks bakken en arroseren, de saus opwarmen, de bietjes kort glaceren en de waterkers aanmaken. Strooi de granaatappelpitjes er pas bij het opmaken overheen.
 
 ---
 
@@ -129,7 +132,7 @@ Een lepel puree en daar half tegenaan de bloemkoolsteak. De pepersaus giet je er
 - **Temperatuur**: koud, dan heet, dan warm.
 - **Textuur**: knapperig en romig, dan vloeibaar, dan zacht met een korst.
 - **Smaak**: fris-zoet, dan umami, dan peperig en rijk.
-- **Terugkerende draad**: citrus in elke gang (mandarijn, yuzu en citroen). Dat houdt het menu licht.
+- **Terugkerende draad**: citrus in elke gang (mandarijn, yuzu en citroen). Dat houdt het menu licht. In het hoofdgerecht komt daar de frisse zuurte van de granaatappel bij.
 - **Noten**: cashew in het voorgerecht en hazelnoot in het hoofdgerecht. Er zijn geen allergieën, dus dat kan.
 
 ## Wat dit ontwerp niet bevat
@@ -149,3 +152,4 @@ Een lepel puree en daar half tegenaan de bloemkoolsteak. De pepersaus giet je er
 | Bloemkool een dag van tevoren garen | Afgekoeld snijd je hem in nette steaks. Op de avond hoeft er alleen nog een korst op. |
 | Puree in plaats van gebakken aardappeltjes | Puree kun je warm houden in de lage-temperatuuroven. Zo heb je de pan en de hete oven vrij voor de bloemkool. |
 | Pepersaus (au poivre) | Hij past bij het idee "bloemkool als biefstuk" en is goed vooraf te maken. |
+| Geglaceerde bietjes met granaatappel en waterkers erbij | Het hoofdgerecht is bruin, wit en rijk. De bietjes geven zoetheid en kleur, de granaatappel zuur en een krokante beet, de waterkers peper en groen. Samen maken ze het bord feestelijk en lichter. De bietjes kun je de dag ervoor gaar maken, dus er komt weinig werk bij op de avond. |

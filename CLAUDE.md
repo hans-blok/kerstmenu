@@ -14,6 +14,25 @@ Dit bestand is het werkruimtebeleid van `kerstmenu`.
 
 De Entoli Constitutie geldt niet in deze werkruimte. Lees haar niet vóór een taak en gebruik haar hier niet als bron. Zij en de Canons staan in `entoli-canon`; wijzigingen daaraan gebeuren in die repository.
 
+## Begrippen: menu, menukaart en menubalk
+
+Het woord "menu" heeft hier twee betekenissen. Gebruik daarom steeds deze vaste termen, in documenten, agentdefinities, commitberichten en in je antwoorden:
+
+| Term | Betekent | Waar je het ziet |
+|---|---|---|
+| **menu** (ook: **kerstmenu**) | De combinatie van gerechten die samen het diner vormen, per gang (voorgerecht, tussengerecht, hoofdgerecht, dessert). Dit is het domeinbegrip. | `artefacten/<jaar>/chef-kok/kerstmenu-*.md`, de `chef-kok`, de wijnen en boodschappen die bij het menu horen |
+| **menukaart** | De gastvriendelijke tekst van het menu, zoals de gasten die aan tafel lezen. | `menukaart-*.md`, de `menukaart-schrijver` |
+| **menubalk** (of **navigatie**) | De bladwijzers of links waarmee je op de site van pagina naar pagina gaat. Dit is een onderdeel van de site, geen gerecht. | `nav` in `mkdocs.yml`, `overrides/main.html`, de klassen `km-menu*` in `overrides/stylesheets/site.css` |
+
+Deze begrippen staan ook in de constitutie (artikel 3, lid 6). Is er verschil, dan meld je dat aan de gebruiker.
+
+Regels:
+
+- Schrijf "menu" zonder voorvoegsel alleen voor de combinatie van gerechten. Bedoel je de site, schrijf dan "menubalk" of "navigatie", nooit alleen "menu".
+- Is niet duidelijk welke van de twee de gebruiker bedoelt, benoem dan precies de twijfel en vraag het. Ga niet gokken.
+- De CSS-klassen `km-menu*` en het label `aria-label="Menu"` zijn code-identifiers en blijven zoals ze zijn. In de uitleg ervan heet het onderdeel menubalk.
+- Een pagina in de menubalk mag "Menu" heten, als zij het menu (de gerechten) toont. Dat is dan een paginatitel en geen onderdeel van de menubalk zelf.
+
 ## Werkmateriaal
 
 Zet werkmateriaal, waaronder eenmalige en tijdelijke scripts, in `temp/` (niet in git). Materiaal in `temp/` heeft geen gezag.
@@ -35,6 +54,7 @@ De agents in `.claude/agents/` staan via `~/.claude/agents/` ook in andere repos
 - Agent template: `templates/claude-agent.template.md`
 - Tooling workspace: `.` (deze repository)
 - Script metadata fields: zie "Nieuwe scripts".
+- Kookgerei: `kookgerei/kookgerei.md` (de apparaten en het gereedschap waarmee `chef-kok` en `sous-chef` rekening houden). Bestaat het bestand niet, dan gaan ze uit van een gewone keuken en melden ze dat.
 
 ## Agentdefinities
 

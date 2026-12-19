@@ -2,33 +2,9 @@
 
 ## 1. Inleiding
 
-Een retroglas met sla, vegan kip, mandarijn en een frisse kerriesaus. Romig, fris-zoet en krokant. Bijna alles maak je vooraf. Op de avond vul je alleen de glazen. Dit recept is omgerekend van twee naar zes personen voor het kerstdiner van 24 december 2026. De pannen, de bakporties en de potten zijn aangepast, je hoeft dus niet alles zelf om te rekenen.
-
-- **Gang**: voorgerecht
-- **Aantal personen**: zes (zes glazen)
-- **Dieet**: vegan
-- **Moeilijkheid**: makkelijk. Het meeste werk is snijden en kip bakken in porties.
-- **Voorbereiding**:
-    - een paar dagen ervoor: ongeveer dertig minuten
-    - de dag ervoor: ongeveer een uur en een kwartier
-    - op de avond: ongeveer twintig minuten
-- **Gebaseerd op**: het ontwerp in `kerstmenu-2026-vegan.md` en het recept voor twee personen in `recept-voorgerecht-kip-mandarijncocktail-2-pers.md`.
-
-Je werkt op drie momenten:
-
-- **Een paar dagen ervoor**: ui inleggen en de crunch roosteren.
-- **De dag ervoor**: saus en glans maken, de kip in drie porties bakken en de mandarijnen in partjes snijden.
-- **Op de avond**: groen en sla snijden, de glazen vullen en serveren.
-
-**Wat kan vooraf**: alles behalve het snijden van de bosui, de koriander en de little gem, en het vullen van de glazen. De ui, de crunch, de saus, de glans, de gebakken kip en de mandarijnpartjes zijn al klaar voordat de gasten komen.
-
-**Allergenen en dieet**
-
-- **Bevat**: noten (cashew), sesam, soja (sojasaus; vaak ook in de kipstukjes), gluten (sojasaus bevat meestal tarwe; veel vegan kip is gemaakt van tarwe-eiwit).
-- **Kan bevatten, controleer het etiket**: mosterd (in veel mayonaise), selderij of mosterd (in sommige kerriepoeders).
-- **Vegan**: alleen als je dit controleert:
-    - Veel "vegetarische" kipstukjes bevatten kippenei-eiwit. Kies een pak waarop "vegan" staat.
-    - Controleer of de mayonaise vegan is (zonder ei).
+| Type gerecht | Korte beschrijving |
+|---|---|
+| Voorgerecht | Een retroglas met sla, vegan kip, mandarijn en een frisse kerriesaus. Romig, fris-zoet en krokant. Bijna alles maak je vooraf. Op de avond vul je alleen de glazen. |
 
 ---
 
@@ -54,33 +30,46 @@ Je werkt op drie momenten:
 
     ### 3.1 Mise en place
 
-    1. Zet de koekenpan (28 cm), het steelpannetje (16 cm), een fijne rasp, een citruspers, de snijplank, het kleine mes, vier kommetjes, een middelgrote kom (ongeveer 500 ml), een grote kom voor de mandarijnpartjes en twee borden klaar. Leg op één bord keukenpapier.
+    1. Zet het steelpannetje (16 cm), een fijne rasp, een citruspers, de snijplank, het kleine mes, vier kommetjes, een middelgrote kom (ongeveer 500 ml), een grote kom voor de mandarijnpartjes klaar. Zet ook een schoon potje of kommetje klaar om de glans in te bewaren.
     2. Was twaalf mandarijnen en een limoen.
     3. Rasp van zes mandarijnen de schil fijn: alleen het oranje, niet het witte. Doe 1½ tl rasp in een kommetje voor de saus. Bewaar de rest afgedekt in de koelkast voor de avond.
     4. Pers dezelfde zes mandarijnen uit. Je hebt 135 ml sap nodig. Doe 90 ml (6 el) in een kommetje voor de glans en 45 ml (3 el) bij de rasp voor de saus. Heb je te weinig sap, pers dan een extra mandarijn uit.
     5. Pers een halve limoen uit en doe 1 el limoensap (15 ml) bij de saus.
     6. Rasp 15 g verse gember (een stukje van ongeveer 6 cm) en doe het bij het sap voor de glans. Zet 1 el sojasaus (15 ml) en 1 el ahornsiroop (15 ml) ernaast. Geen ahornsiroop in huis? Neem 3 tl suiker.
     7. Zet 9 el vegan mayonaise (135 g), 1½ tl kerriepoeder en twee snufjes zout klaar voor de saus.
-    8. Weeg 450 g vegan kipstukjes af en verdeel ze in drie porties van 150 g op een bord of in drie kommetjes. Zet 3 el zonnebloemolie klaar.
-    9. Snijd de andere zes mandarijnen in partjes zonder vliesjes. Dat heet een **suprême**: snijd boven en onder een kapje af, snijd de schil met het wit eraf en snijd dan met het kleine mes het vruchtvlees los tussen de vliesjes. Lukt dat niet mooi, pel ze dan gewoon en trek de partjes los. Doe de partjes in de grote kom. Reken ongeveer twintig minuten voor zes mandarijnen. Je kunt dit ook doen terwijl de glans staat in te koken.
+    8. Snijd de andere zes mandarijnen in partjes zonder vliesjes. Dat heet een **suprême**: snijd boven en onder een kapje af, snijd de schil met het wit eraf en snijd dan met het kleine mes het vruchtvlees los tussen de vliesjes. Lukt dat niet mooi, pel ze dan gewoon en trek de partjes los. Doe de partjes in de grote kom. Reken ongeveer twintig minuten voor zes mandarijnen. Je kunt dit ook doen terwijl de glans staat in te koken.
 
     ### 3.2 Bereiding
 
     1. **Saus maken.** Roer in de middelgrote kom de vegan mayonaise (9 el), de kerriepoeder (1½ tl), het mandarijnsap (3 el), de mandarijnrasp (1½ tl) en het limoensap (1 el) glad. Voeg zout (twee snufjes) toe. De saus moet romig zijn, met een duidelijk zuurtje. Te dik? Roer er nog een paar druppels mandarijnsap door. Proef de saus nog eens als hij koud is: koud smaakt hij minder zuur.
-    2. **Glans maken.** Breng in het steelpannetje het mandarijnsap (6 el), de gember (15 g), de sojasaus (1 el) en de ahornsiroop (1 el) aan de kook. Laat drie tot vier minuten zacht inkoken, tot het een beetje stroperig is. Het is meer vocht dan voor twee personen, dus het duurt iets langer. Zet het vuur uit.
-    3. **Kip bakken, in drie porties.** Zes porties in één keer bakken lukt niet: de stukjes gaan stomen in plaats van bruin worden. Bak daarom steeds één portie van 150 g.
+    2. **Glans maken.** Breng in het steelpannetje het mandarijnsap (6 el), de gember (15 g), de sojasaus (1 el) en de ahornsiroop (1 el) aan de kook. Laat drie tot vier minuten zacht inkoken, tot het een beetje stroperig is. Het is meer vocht dan voor twee personen, dus het duurt iets langer. Zet het vuur uit, giet de glans in het schone potje en laat afkoelen.
+    3. **Bewaren.** Zet de saus, de mandarijnpartjes (van zes mandarijnen) en de glans elk afgedekt in de koelkast. Zet ook de mandarijnrasp (de rest) afgedekt in de koelkast.
+
+---
+
+??? note "4. Op de ochtend van het diner: de kip"
+
+    ### 4.1 Mise en place
+
+    1. Zet de koekenpan (28 cm) en twee borden klaar. Leg op één bord keukenpapier.
+    2. Weeg 450 g vegan kipstukjes af en verdeel ze in drie porties van 150 g op een bord of in drie kommetjes. Zet 3 el zonnebloemolie klaar.
+    3. Haal de glans uit de koelkast.
+
+    ### 4.2 Bereiding
+
+    1. **Kip bakken, in drie porties.** Zes porties in één keer bakken lukt niet: de stukjes gaan stomen in plaats van bruin worden. Bak daarom steeds één portie van 150 g.
         1. Verhit de zonnebloemolie (1 el) in de koekenpan (28 cm) op hoog vuur.
         2. Leg één portie vegan kipstukjes (150 g) in één laag in de pan. Bak ze vier tot vijf minuten en keer ze een paar keer, tot ze goudbruin zijn aan de randen. Kijk ook op het pak: sommige merken willen een iets kortere tijd.
         3. Schep de portie op het tweede bord. Veeg zo nodig losse, zwarte stukjes uit de pan met keukenpapier.
         4. Herhaal dit voor de tweede portie (150 g, met 1 el zonnebloemolie) en de derde portie (150 g, met 1 el zonnebloemolie).
-    4. **Kip glanzen.** Zet het vuur laag. Doe alle gebakken kip (450 g) terug in de pan. Giet de glans uit stap 2 erover en schep twee minuten om, tot alle stukjes glanzen. Schep de kip op het bord met keukenpapier en laat afkoelen. Is de glans te dik geworden? Roer er één el water door voor je hem over de kip giet.
-    5. **Bewaren.** Zet de kip (450 g), de saus en de mandarijnpartjes (van zes mandarijnen) elk afgedekt in de koelkast. Zet ook de mandarijnrasp (de rest) afgedekt in de koelkast. Laat de kip pas in de koelkast als hij helemaal koud is.
+    2. **Kip glanzen.** Zet het vuur laag. Doe alle gebakken kip (450 g) terug in de pan. Giet de glans erover en schep twee minuten om, tot alle stukjes glanzen. Is de glans te dik geworden? Roer er één el water door voor je hem over de kip giet. Schep de kip op het bord met keukenpapier en laat afkoelen.
+    3. **Bewaren.** Zet de kip (450 g) afgedekt in de koelkast, pas als hij helemaal koud is.
 
 ---
 
-??? note "4. Op de avond"
+??? note "5. Op de avond"
 
-    ### 4.1 Mise en place
+    ### 5.1 Mise en place
 
     1. Haal de kip een half uur voor het eten uit de koelkast. Je serveert hem op kamertemperatuur.
     2. Zet zes mooie glazen klaar (coupe of breed wijnglas, ongeveer 250 ml), met zes kleine bordjes en zes lepeltjes of vorkjes. Zet ze naast elkaar op het aanrecht, zodat je alle glazen laag voor laag kunt vullen.
@@ -90,7 +79,7 @@ Je werkt op drie momenten:
     6. Zet de saus, de mandarijnpartjes, de mandarijnrasp en de crunch klaar. Doe de crunch (90 g) in een schaaltje als je hem aan tafel wilt opstrooien, met een lepeltje.
     7. Snijd als laatste drie kropjes little gem (ongeveer 300 g) in fijne reepjes, zodat de sla fris blijft.
 
-    ### 4.2 Bereiding
+    ### 5.2 Bereiding
 
     1. **Glazen vullen**, in deze volgorde. Vul alle zes de glazen steeds per laag, zo zijn ze even vol:
         1. Onderin de reepjes little gem (drie kropjes, ongeveer 50 g per glas).
@@ -98,7 +87,7 @@ Je werkt op drie momenten:
         3. Een paar lepels saus (alle saus, 9 el mayonaise-mengsel, ongeveer 1½ el per glas). Bedek niet alles, de kip mag nog zichtbaar zijn.
         4. Bovenop de ingelegde ui (anderhalve), de rest van de mandarijnpartjes, de bosui (drie stengels), de koriander (15 g) en een snufje mandarijnrasp per glas.
 
-    ### 4.3 Serveren
+    ### 5.3 Serveren
 
     1. Zet elk glas op een klein bordje, met een lepeltje of vorkje erbij.
     2. Strooi de cashew-sesamcrunch (90 g cashew met sesam, ongeveer 15 g per glas) er als allerlaatste over, vlak voor het opdienen of aan tafel uit het schaaltje. Zo blijft hij krokant.

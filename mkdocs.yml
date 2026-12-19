@@ -41,33 +41,30 @@ markdown_extensions:
   - md_in_html
   - tables
   - toc:
-      permalink: true
+      permalink: false
       toc_depth: 3
   - pymdownx.details
   - pymdownx.highlight:
       anchor_linenums: true
   - pymdownx.inlinehilite
   - pymdownx.superfences
+  - pymdownx.snippets:
+      base_path: "."
+      check_paths: true
   - pymdownx.tabbed:
       alternate_style: true
   - pymdownx.tasklist:
       custom_checkbox: true
 
 # De nav vult de menubalk onder de kop (overrides/main.html). Secties worden daar platgeslagen.
+# Elke rol heeft een map in artefacten/2026/ en één pagina in de menubalk.
 nav:
-  - Home: index.md
-  - Recepten:
-      - Voorgerecht: 2026/recept-voorgerecht-kip-mandarijncocktail-2-pers.md
-      - Tussengerecht: 2026/recept-tussengerecht-champignonbouillon-2-pers.md
-      - Hoofdgerecht: 2026/recept-hoofdgerecht-bloemkoolsteak-au-poivre-2-pers.md
-  - Recepten voor zes:
-      - Voorgerecht: 2026/recept-voorgerecht-kip-mandarijncocktail-6-pers.md
-      - Tussengerecht: 2026/recept-tussengerecht-champignonbouillon-6-pers.md
-      - Hoofdgerecht: 2026/recept-hoofdgerecht-bloemkoolsteak-au-poivre-6-pers.md
-  - Boodschappen:
-      - Zes personen: 2026/boodschappen-kerstmenu-2026-6-pers.md
-      - Twee personen: 2026/boodschappen-kerstmenu-2026-2-pers.md
-      - Lijst 19 december (oefendiner): 2026/boodschappen-oefendiner-2-pers.md
+  - Overzicht: 2026/overzicht.md
+  - Menu: 2026/chef-kok/kerstmenu-2026-vegan.md
+  - Bereiden: 2026/sous-chef/index.md
+  - Oefenen: 2026/sous-chef/oefenen.md
+  - Boodschappen: 2026/inkoper/index.md
+  - Dranken: 2026/dranken/index.md
 
 # Bestanden die niet in de nav staan, geven geen waarschuwing.
 validation:

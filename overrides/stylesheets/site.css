@@ -564,3 +564,94 @@ summary:focus-visible,
     color: var(--ea-ink);
   }
 }
+
+/* ---------- Matrix van tegels (pagina Bereiden): gerecht × moment ---------- */
+.md-typeset .matrix {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.6em;
+  margin: 1.5em 0;
+}
+
+.md-typeset .matrix > div {
+  margin: 0;
+}
+
+.md-typeset .matrix p {
+  margin: 0.3em 0 0;
+}
+
+.md-typeset .matrix__kop {
+  display: none; /* smal scherm: de koppen staan in de tegels zelf */
+  font-weight: 700;
+  color: var(--ea-petrol);
+}
+
+.md-typeset .matrix__rij {
+  font-weight: 700;
+  font-size: 1.1em;
+  margin-top: 0.8em;
+  padding-bottom: 0.2em;
+  border-bottom: 2px solid var(--ea-petrol);
+}
+
+.md-typeset .matrix__tegel {
+  padding: 0.7em 0.9em;
+  background: #fff;
+  border: 1px solid var(--ea-line);
+  border-left: 4px solid var(--ea-petrol);
+  border-radius: 0.2em;
+  font-size: 0.9em;
+}
+
+.md-typeset .matrix__tegel--leeg {
+  background: transparent;
+  border-left-color: var(--ea-line);
+  color: var(--ea-ink-muted);
+  font-style: italic;
+}
+
+/* Brede schermen: koppen bovenaan, gerechten links, tegels in een raster */
+@media screen and (min-width: 60em) {
+  .md-typeset .matrix {
+    grid-template-columns: 8em repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+  }
+  .md-typeset .matrix__kop {
+    display: block;
+    padding-bottom: 0.2em;
+    border-bottom: 2px solid var(--ea-petrol);
+  }
+  .md-typeset .matrix__rij {
+    margin-top: 0;
+    padding: 0.7em 0;
+    border-bottom: 0;
+    align-self: center;
+  }
+}
+
+/* Smal scherm: elke tegel noemt zijn moment zelf (kolom volgt uit de volgorde in het raster) */
+.md-typeset .matrix__tegel::before {
+  display: block;
+  font-size: 0.8em;
+  font-style: normal;
+  font-weight: 700;
+  color: var(--ea-petrol);
+}
+.md-typeset .matrix > :nth-child(5n + 2).matrix__tegel::before { content: "Een paar dagen ervoor"; }
+.md-typeset .matrix > :nth-child(5n + 3).matrix__tegel::before { content: "De dag ervoor"; }
+.md-typeset .matrix > :nth-child(5n + 4).matrix__tegel::before { content: "Op de dag zelf"; }
+.md-typeset .matrix > :nth-child(5n).matrix__tegel::before { content: "Vlak voor het diner"; }
+
+@media screen and (min-width: 60em) {
+  .md-typeset .matrix__tegel::before { content: none !important; }
+}
+
+/* Oefenpagina: twee kolommen (zondag, maandag) in plaats van vier */
+.md-typeset .matrix--oefenen > :nth-child(3n + 2).matrix__tegel::before { content: "Zondag"; }
+.md-typeset .matrix--oefenen > :nth-child(3n).matrix__tegel::before { content: "Maandag"; }
+@media screen and (min-width: 60em) {
+  .md-typeset .matrix--oefenen {
+    grid-template-columns: 10em repeat(2, minmax(0, 1fr));
+  }
+}

@@ -2,30 +2,9 @@
 
 ## 1. Inleiding
 
-Een dikke plak bloemkool als kerstbiefstuk. Zacht en sappig van binnen, diepbruin van buiten. Met een romige pepersaus, zijdezachte puree, hazelnootgremolata en frisse waterkers.
-
-**Hoeveel bloemkool?** Uit één grote bloemkool snijd je twee mooie steaks uit het midden. Dat is precies genoeg voor twee personen. De zijkanten worden geroosterde roosjes voor op tafel.
-
-- **Aantal personen**: twee
-- **Voorbereiding**:
-    - ongeveer één uur, verdeeld over drie dagen
-    - garen in de oven: ongeveer twee uur
-    - vlak voor het eten: ongeveer twintig minuten
-
-Je werkt op vier momenten:
-
-- **Een paar dagen ervoor**: pepersaus maken en hazelnoten roosteren.
-- **De dag ervoor**: de bloemkool langzaam garen, laten afkoelen en in steaks snijden.
-- **Op de dag zelf**: puree maken, roosjes en blaadjes roosteren, gremolata maken en alles warm houden.
-- **Vlak voor het eten**: saus opwarmen, steaks bakken, waterkers aanmaken en serveren.
-
-**Allergenen en dieet**
-
-- **Bevat**: noten (hazelnoot), soja (witte miso; soja-kookroom of sojamelk als je die kiest).
-- **Kan bevatten, controleer het etiket**: selderij (in veel bouillonblokjes en -poeders), gluten (sommige witte miso wordt met gerst gemaakt; sommige bouillonblokjes bevatten tarwe; havermelk en haverroom zijn alleen glutenvrij als dat erop staat), sulfiet (soms in cognac en in kappertjes of peperkorrels op pekel).
-- **Vegan**: alleen als je dit controleert:
-    - Sommige margarine en "plantaardige boter" bevat karnemelk of wei. Kies een product waarop "vegan" of "100% plantaardig" staat.
-    - Sommige bouillonblokjes en -poeders bevatten vet of smaakstoffen van dieren. Kies een product waarop "vegan" staat.
+| Type gerecht | Korte beschrijving |
+|---|---|
+| Hoofdgerecht | Een dikke plak bloemkool als kerstbiefstuk. Zacht en sappig van binnen, diepbruin van buiten. Met een romige pepersaus, een ster van zijdezachte puree, geglaceerde bietjes met granaatappel en waterkers, en hazelnootgremolata. Voor twee personen. |
 
 ---
 
@@ -60,7 +39,7 @@ Je werkt op vier momenten:
     3. Snijd het onderste stukje stronk vlak af, zodat de bloemkool rechtop staat. Laat de rest van de stronk zitten: die houdt de steaks straks bij elkaar.
     4. Pers twee teentjes knoflook en roer ze met 1 tl (5 g) zout door 30 g zachte vegan boter.
     5. Pak vier takjes verse tijm.
-    6. Zet één hele knoflookbol en 1 tl olijfolie klaar.
+    6. Zet één hele knoflookbol, 1 tl (5 ml) olijfolie en een vel aluminiumfolie klaar.
 
     ### 3.2 Bereiding
 
@@ -71,6 +50,7 @@ Je werkt op vier momenten:
     5. **Afkoelen.** Laat de bloemkool afkoelen en zet hem minstens drie uur, of een nacht, in de koelkast. Bewaar de knoflookbol in de folie in de koelkast.
     6. **Steaks snijden.** Zet de koude bloemkool rechtop op de snijplank, met de stronk naar beneden. Snijd alleen als hij echt goed koud is: een koude bloemkool breekt minder snel dan een warme. Snijd met het grote mes recht door het midden, door de stronk heen, twee plakken van ongeveer 2,5 cm dik. Zo blijft elke plak heel. Leg de steaks op een bord, dek ze af en zet ze in de koelkast. Brokkelt er toch een stuk af? Bak dat gewoon mee en leg de stukken op het bord tegen elkaar: met saus en gremolata ziet niemand het.
     7. Breek de zijkanten in roosjes en bewaar die afgedekt in de koelkast, apart van de steaks.
+    8. **Bieten snijden.** Haal de gekookte bieten (200 g, kant en klaar uit de verpakking) uit de verpakking en dep ze droog. Snijd ze in partjes van ongeveer 3 cm, samen ongeveer twaalf. Draag eventueel handschoenen, want bieten kleuren je handen. Bewaar de partjes afgedekt in een bakje in de koelkast.
 
 ---
 
@@ -78,20 +58,23 @@ Je werkt op vier momenten:
 
     ### 4.1 Mise en place
 
-    1. Zet een middelgrote pan, een klein pannetje voor de melk, een pureeknijper of fijne zeef met een lepel, een ovenschaal met deksel, een bakplaat met bakpapier, een klein kommetje, een snijplank, een mes en een fijne rasp klaar. Gebruik geen staafmixer voor de puree: daarmee wordt hij taai.
-    2. Schil 500 g kruimige aardappels en snijd ze in gelijke stukken van ongeveer 4 cm.
-    3. Meet 125 ml haver- of sojamelk af en weeg 40 g vegan boter af.
-    4. Haal de roosjes, de kleine blaadjes en de geroosterde knoflookbol uit de koelkast. Zet 1 el olijfolie en een snufje zout klaar voor de roosjes.
+    1. Zet een middelgrote pan, een klein pannetje voor de melk, een pureeknijper of fijne zeef met een lepel, een bakvorm of kleine bakplaat met rand van ongeveer 16 x 12 cm met bakpapier voor de puree, een ster-uitsteekvorm van ongeveer 7 cm, een tweede klein pannetje voor de bietjes, een bakplaat met bakpapier, een klein kommetje, een snijplank, een mes en een fijne rasp klaar. Gebruik geen staafmixer voor de puree: daarmee wordt hij taai.
+    2. Schil 270 g kruimige aardappels en snijd ze in gelijke stukken van ongeveer 4 cm.
+    3. Meet 45 ml haver- of sojamelk af en weeg 20 g vegan boter af.
+    4. Haal de roosjes, de kleine blaadjes, de bietenpartjes en de geroosterde knoflookbol uit de koelkast. Zet 1 el olijfolie en een snufje zout klaar voor de roosjes.
     5. Rasp de schil van een halve citroen. Hak 10 g platte peterselie en pers of rasp een half teentje knoflook. Hak 25 g van de geroosterde hazelnoten grof. Zet een snufje zout klaar.
+    6. Meet voor de bietjes 50 ml sinaasappelsap (het sap van één sinaasappel), 1 el (15 ml) balsamicoazijn en 2 tl (10 ml) ahornsiroop af. Zet een snufje zout klaar.
+    7. Haal 30 g pitjes uit een halve granaatappel: klop ze boven een kom los met een houten lepel. Dek ze af en zet ze in de koelkast.
 
     ### 4.2 Bereiding
 
-    1. **Puree koken.** Zet de aardappels (500 g) in een pan met koud water en een flinke snuf zout. Breng aan de kook en kook ze twintig minuten, tot een mes er zonder weerstand in gaat. Giet ze af en laat ze twee minuten droogstomen in de pan zonder deksel.
-    2. **Puree maken.** Warm de haver- of sojamelk (125 ml) met de vegan boter (40 g) in het kleine pannetje. Knijp de zachte teentjes uit de geroosterde knoflookbol (één). Druk de aardappels en de knoflook door de pureeknijper of zeef. Roer de warme melk met boter er in delen door, tot de puree zijdezacht en glanzend is. Breng op smaak met zout.
-    3. **Puree opzij zetten.** Doe de puree in de ovenschaal, doe de deksel erop en zet hem weg tot de oven in stap 5 op lage temperatuur staat. Hij mag zo een half uur wachten; in de warme oven wordt hij weer heet.
+    1. **Puree koken.** Zet de aardappels (270 g) in een pan met koud water en een flinke snuf zout. Breng aan de kook en kook ze twintig minuten, tot een mes er zonder weerstand in gaat. Giet ze af en laat ze twee minuten droogstomen in de pan zonder deksel.
+    2. **Puree maken.** Warm de haver- of sojamelk (45 ml) met de vegan boter (20 g) in het kleine pannetje. Knijp de zachte teentjes uit de geroosterde knoflookbol (één). Druk de aardappels (270 g) en de knoflook door de pureeknijper of zeef. Roer de warme melk met boter er in delen door, tot de puree glad en glanzend is. Hij is bewust stevig, ongeveer als dikke vla. Anders houden de sterren hun vorm niet. Breng op smaak met zout. Je hebt nu ongeveer 340 g puree.
+    3. **Puree laten opstijven.** Schraap de puree op de bakvorm met bakpapier en strijk hem glad tot een laag van ongeveer 2 cm. Laat hem een kwartier afkoelen. Dek hem daarna af met folie en zet hem minstens een uur in de koelkast. Hij moet echt stevig zijn voordat je er sterren uit steekt.
     4. **Roosjes en blaadjes roosteren.** Verwarm de oven voor op 220 °C (hetelucht 200 °C). Hussel de roosjes en de bloemkoolblaadjes met de olijfolie (1 el) en het zout (een snufje) op de bakplaat met bakpapier. Rooster ze. Haal de blaadjes er na acht tot tien minuten af, als de randen bruin en krokant zijn. Rooster de roosjes nog tien minuten door, tot ze goudbruin zijn. Bewaar de blaadjes onafgedekt op kamertemperatuur, dan blijven ze krokant.
-    5. **Oven laag zetten.** Zet de oven op 90 °C en laat de deur even op een kier tot hij is afgekoeld. Zet de puree (afgedekt), de roosjes en de twee borden erin. De puree blijft zo tot anderhalf uur mooi.
+    5. **Oven laag zetten.** Zet de oven op 90 °C en laat de deur even op een kier tot hij is afgekoeld. Zet de roosjes en de twee borden erin. De roosjes blijven zo tot anderhalf uur mooi.
     6. **Gremolata maken.** Meng de gehakte hazelnoten (25 g) met de peterselie (10 g), de citroenrasp (van een halve citroen), de knoflook (een half teentje) en het zout (een snufje). Zet het afgedekt weg.
+    7. **Bietjes glaceren.** Giet het sinaasappelsap (50 ml), de balsamicoazijn (15 ml) en de ahornsiroop (10 ml) in het tweede pannetje. Laat op middelhoog vuur vier tot vijf minuten inkoken, tot er ongeveer 30 ml over is. De saus is dan stroperig. Zet het vuur laag, voeg de bietenpartjes (twaalf) toe en schep ze één minuut om, tot ze glanzen. Proef en voeg een snufje zout toe. Doe de bietjes in een kommetje, dek af met folie en zet ze naast de roosjes in de warme oven.
 
 ---
 
@@ -103,20 +86,24 @@ Je werkt op vier momenten:
     2. Zet een grote koekenpan met dikke bodem (28 tot 30 cm), een brede spatel, een eetlepel, het steelpannetje met de pepersaus en een kom voor de waterkers klaar.
     3. Meet 2 el zonnebloemolie af en weeg 30 g vegan boter af. Pak twee takjes verse tijm en 1 el (10 g) uitgelekte kappertjes.
     4. Was en droog 40 g waterkers. Zet 1 tl olijfolie, 1 tl citroensap en een snufje zout klaar.
-    5. Zet nog 1 tl goede olijfolie klaar voor het kuiltje in de puree, en een kannetje voor de saus en een schaaltje voor de roosjes.
+    5. Zet nog 1 tl goede olijfolie klaar voor over de sterren, en een kannetje voor de saus en een schaaltje voor de roosjes.
+    6. Zet de bakvorm met de koude puree, de ster-uitsteekvorm (7 cm), een kleine bakplaat met bakpapier en aluminiumfolie klaar. Haal de granaatappelpitjes (30 g) uit de koelkast.
 
     ### 5.2 Bereiding
 
-    1. **Saus opwarmen.** Warm de pepersaus zacht op in het steelpannetje. Te dik? Roer er een scheutje water door.
-    2. **Steaks bakken.** Verhit de zonnebloemolie (2 el) in de grote koekenpan op hoog vuur, tot de olie glinstert en net begint te walmen. Leg de twee steaks voorzichtig in de pan. Bak ze vier minuten zonder te verschuiven, tot de onderkant diepbruin is. Keer ze voorzichtig met een brede spatel en bak de andere kant drie minuten. Passen ze niet samen in de pan? Bak ze één voor één en zet de eerste in de warme oven.
-    3. **Arroseren.** Zet het vuur middelhoog. Voeg de vegan boter (30 g), de tijm (twee takjes) en de kappertjes (1 el) toe. Kantel de pan een beetje, zodat de schuimende boter zich aan één kant verzamelt. Schep die boter twee minuten steeds met een lepel over de steaks. Dat heet **arroseren**. De korst moet donker goudbruin zijn, bijna gekaramelliseerd. Bleek is niet goed genoeg.
-    4. **Waterkers aanmaken.** Hussel de waterkers (40 g) in de kom met de olijfolie (1 tl), het citroensap (1 tl) en een snufje zout. Doe dit pas nu, anders wordt hij slap.
+    1. **Sterren steken en verwarmen.** Doe dit vijfenveertig minuten voor je wilt eten. Haal de bakvorm met de koude puree uit de koelkast. Steek met de ster-uitsteekvorm twee sterren uit de puree. Leg ze (elk ongeveer 55 g) met een spatel op de kleine bakplaat met bakpapier. Dek ze af met aluminiumfolie en zet de plaat in de oven (90 °C). Na veertig minuten zijn ze door en door heet. De puree die overblijft, is voor de kok.
+    2. **Saus opwarmen.** Warm de pepersaus zacht op in het steelpannetje. Te dik? Roer er een scheutje water door.
+    3. **Steaks bakken.** Verhit de zonnebloemolie (2 el) in de grote koekenpan op hoog vuur, tot de olie glinstert en net begint te walmen. Leg de twee steaks voorzichtig in de pan. Bak ze vier minuten zonder te verschuiven, tot de onderkant diepbruin is. Keer ze voorzichtig met een brede spatel en bak de andere kant drie minuten. Passen ze niet samen in de pan? Bak ze één voor één en zet de eerste in de warme oven.
+    4. **Arroseren.** Zet het vuur middelhoog. Voeg de vegan boter (30 g), de tijm (twee takjes) en de kappertjes (1 el) toe. Kantel de pan een beetje, zodat de schuimende boter zich aan één kant verzamelt. Schep die boter twee minuten steeds met een lepel over de steaks. Dat heet **arroseren**. De korst moet donker goudbruin zijn, bijna gekaramelliseerd. Bleek is niet goed genoeg.
+    5. **Waterkers aanmaken.** Hussel de waterkers (40 g) in de kom met de olijfolie (1 tl), het citroensap (1 tl) en een snufje zout. Doe dit pas nu, anders wordt hij slap.
 
     ### 5.3 Serveren
 
-    1. Serveer op warme borden. Een flinke lepel puree op elk bord. Maak er met de bolle kant van de lepel een kuiltje in en doe de olijfolie (1 tl, verdeeld) erin.
-    2. Leg de bloemkoolsteak half tegen de puree. Schep de kappertjes en wat boter uit de pan erover.
-    3. Strooi de gremolata (alles, verdeeld) over de steak en leg de krokante blaadjes erbij.
-    4. Een toef waterkers (40 g, verdeeld) ernaast.
-    5. Giet de pepersaus naast de steak, of zet hem in een kannetje op tafel. Zo blijft de korst knapperig.
-    6. Zet de geroosterde roosjes in een schaaltje op tafel, zodat iedereen zelf kan nemen.
+    1. Serveer op warme borden. Leg met een spatel op elk bord één puree-ster (twee) en druppel er wat olijfolie over (1 tl, verdeeld).
+    2. Leg de bloemkoolsteak half tegen de ster. Schep de kappertjes en wat boter uit de pan erover.
+    3. Schep naast elke steak zes bietenpartjes (samen twaalf), met een beetje van het glazuur.
+    4. Strooi de granaatappelpitjes (30 g, verdeeld) over de bietjes en de steak.
+    5. Strooi de gremolata (alles, verdeeld) over de steak en leg de krokante blaadjes erbij.
+    6. Leg een toef waterkers (40 g, verdeeld) op de bietjes.
+    7. Giet de pepersaus naast de steak, of zet hem in een kannetje op tafel. Zo blijft de korst knapperig.
+    8. Zet de geroosterde roosjes in een schaaltje op tafel, zodat iedereen zelf kan nemen.

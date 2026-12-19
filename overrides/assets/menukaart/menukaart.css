@@ -1,0 +1,103 @@
+/* Menukaart in toprestaurantstijl. Geladen op de homepage en op pagina's met `menukaart: true`
+   in de front matter (overrides/main.html). De tekst zelf staat in
+   artefacten/2026/chef-kok/menukaart-kerstavond-2026.md. */
+
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/dm-sans-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/dm-sans-latin-700-normal.woff2") format("woff2");
+}
+
+.md-typeset .menukaart {
+  --mk-creme: #fbf5e6;
+  --mk-groen: #1f4a36;
+  --mk-goud: #c9a24a;
+  --mk-goud-tekst: #8a6a1d; /* donkerder goud voor kleine tekst, voldoende contrast op crème */
+  box-sizing: border-box;
+  max-width: 30rem;
+  margin: 2.5rem auto;
+  padding: 3.2rem 2rem 3.4rem;
+  text-align: center;
+  color: var(--mk-groen);
+  background: var(--mk-creme);
+  border: 1px solid var(--mk-goud);
+  outline: 1px solid var(--mk-goud);
+  outline-offset: -9px;
+  font-family: "DM Sans", system-ui, sans-serif;
+  font-weight: 400;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.md-typeset .menukaart h1,
+.md-typeset .menukaart h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-family: inherit;
+  color: inherit;
+}
+
+.md-typeset .menukaart h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+}
+.md-typeset .menukaart h1::before {
+  content: "\2605";
+  display: block;
+  margin-bottom: 0.9rem;
+  font-size: 1.1rem;
+  line-height: 1;
+  color: var(--mk-goud);
+}
+.md-typeset .menukaart h1::after {
+  content: "";
+  display: block;
+  width: 3.5rem;
+  height: 1px;
+  margin: 1.3rem auto 0;
+  background: var(--mk-goud);
+}
+
+.md-typeset .menukaart h2 {
+  margin-top: 3rem;
+  margin-bottom: 0.8rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--mk-goud-tekst);
+}
+
+.md-typeset .menukaart p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.md-typeset .menukaart strong {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.md-typeset .menukaart .headerlink,
+.md-typeset .menukaart br { display: none; }
+
+@media (max-width: 30em) {
+  .md-typeset .menukaart { margin: 1.5rem 0; padding: 2.6rem 1.3rem 2.8rem; outline-offset: -7px; }
+  .md-typeset .menukaart h1 { font-size: 2rem; }
+  .md-typeset .menukaart strong { font-size: 1.2rem; }
+}

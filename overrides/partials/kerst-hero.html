@@ -1,0 +1,24 @@
+{#-
+  Kersthero voor de homepage: titel, de menukaart en zes dansende namen.
+  Wordt alleen door overrides/main.html ingevoegd als page.is_homepage waar is.
+  De tekst van de menukaart komt uit de homepage zelf (page.content); sneeuw wordt door assets/kerst/kerst.js aangezet.
+-#}
+<section class="kk-hero" aria-labelledby="kk-titel">
+  <div class="kk-sneeuw" aria-hidden="true"></div>
+  <p class="kk-titel" id="kk-titel" role="heading" aria-level="1">Kerstavond 2026</p>
+
+  <div class="kk-kaart md-typeset">
+    {{ page.content }}
+  </div>
+
+  <div class="kk-grond" aria-hidden="true"></div>
+
+  <ul class="kk-namen">
+    <li class="kk-naam kk-naam--1"><span class="kk-naam__x"><span class="kk-naam__tekst">Leanne</span></span></li>
+    <li class="kk-naam kk-naam--2"><span class="kk-naam__x"><span class="kk-naam__tekst">Hans</span></span></li>
+    <li class="kk-naam kk-naam--3"><span class="kk-naam__x"><span class="kk-naam__tekst">Renske</span></span></li>
+    <li class="kk-naam kk-naam--4"><span class="kk-naam__x"><span class="kk-naam__tekst">Anneke</span></span></li>
+    <li class="kk-naam kk-naam--5"><span class="kk-naam__x"><span class="kk-naam__tekst">Sterre</span></span></li>
+    <li class="kk-naam kk-naam--6"><span class="kk-naam__x"><span class="kk-naam__tekst">Arvid</span></span></li>
+  </ul>
+</section>
