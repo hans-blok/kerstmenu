@@ -62,9 +62,18 @@ nav:
   - Overzicht: 2026/overzicht.md
   - Menu: 2026/chef-kok/kerstmenu-2026-vegan.md
   - Bereiden: 2026/sous-chef/index.md
-  - Oefenen: 2026/sous-chef/oefenen.md
   - Boodschappen: 2026/inkoper/index.md
   - Dranken: 2026/dranken/index.md
+  - Pdf's: 2026/pdfs.md
+
+# Oefenen staat niet op de site: de oefenpagina en de oefenversies voor twee personen blijven in de repository.
+exclude_docs: |
+  2026/sous-chef/oefenen.md
+  2026/sous-chef/*-2-pers/
+
+# Maakt per onderdeel en moment een pagina en zet de pdf's uit docs/recepten op de site.
+hooks:
+  - scripts/mkdocs_momentpaginas.py
 
 # Bestanden die niet in de nav staan, geven geen waarschuwing.
 validation:

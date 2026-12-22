@@ -112,6 +112,6 @@ In de boodschappenlijst staat al een klein flesje cognac voor de pepersaus. Dat 
 
 ## Bronnen
 
-- Ontwerp: `artefacten/2026/chef-kok/kerstmenu-2026-vegan.md`
-- Boodschappenlijst: `artefacten/2026/inkoper/boodschappen-kerstmenu-2026-6-pers.md`
+- Ontwerp: [het kerstmenu van de chef-kok](../chef-kok/kerstmenu-2026-vegan.md)
+- Boodschappenlijst: [de boodschappen voor zes personen](../inkoper/boodschappen-kerstmenu-2026-6-pers.md)
 - Winkel: [Grüner Veltliner bij Gall & Gall](https://www.gall.nl/wijn/gruner-veltliner/), [Pinot Noir bij Gall & Gall](https://www.gall.nl/wijn/pinot-noir/), [alcoholvrije wijn](https://www.gall.nl/alcoholvrij/wijn/)

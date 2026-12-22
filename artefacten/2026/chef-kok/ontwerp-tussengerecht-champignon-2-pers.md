@@ -1,6 +1,6 @@
 # Ontwerp tussengerecht: warme champignonbouillon met knapperige ui en bieslook
 
-Kerstdiner 24 december 2026, twee personen, geen allergieën (noten zijn oké). Dit ontwerp is een eenvoudiger alternatief voor het tussengerecht in `kerstmenu-2026-vegan.md` (heldere bouillon van paddenstoelen en kombu). `kerstmenu-2026-vegan.md` is niet aangepast. Onderaan staat wat daardoor opnieuw bekeken moet worden.
+Kerstdiner 24 december 2026, twee personen, geen allergieën (noten zijn oké). Dit ontwerp is een eenvoudiger alternatief voor het tussengerecht in [het kerstmenu](kerstmenu-2026-vegan.md) (heldere bouillon van paddenstoelen en kombu). Het kerstmenu is niet aangepast. Onderaan staat wat daardoor opnieuw bekeken moet worden.
 
 ## Het idee
 
@@ -80,11 +80,11 @@ Mijn keuze is optie A. De pepersaus blijft ook gewoon een paar dagen vooraf te m
 
 Als je dit ontwerp kiest, moeten deze documenten in `artefacten/2026/` opnieuw bekeken worden:
 
-- **`kerstmenu-2026-vegan.md`** (door de chef-kok, na jouw keuze): de titel, het idee en de componenten van het tussengerecht; de zin "bijna alles kun je de dag ervoor of een paar dagen ervoor maken" en "op het laatste moment doe je maar drie dingen" (de bouillon wordt nu in de middag gemaakt); de regel "terugkerende draad: citrus in elke gang"; de tabel met gemaakte keuzes, waar staat dat het tussengerecht helemaal vooraf gemaakt kan worden.
-- **`recept-tussengerecht-paddenstoelenbouillon-2-pers.md`** (`sous-chef`): vervangen door een nieuw recept van dit ontwerp, met hoeveelheden, tijden en het tijdpad op de dag zelf.
-- **`recept-hoofdgerecht-bloemkoolsteak-au-poivre-2-pers.md`** (`sous-chef`): de pepersaus (de stap met 100 ml paddenstoelenbouillon en de mise en place), de opmerking dat de saus de bouillon van het tussengerecht gebruikt, de allergenenregel over de sojasaus in de bouillon (soja zit dan alleen nog in de witte miso en eventueel de kookroom) en de tip om de saus bij te maken met "water of bouillon". Ook de volgorde "maak eerst die bouillon" vervalt.
-- **`recept-voorgerecht-kip-mandarijncocktail-2-pers.md`** (`sous-chef`): geen inhoudelijke wijziging nodig. Controleer wel of de sojasaus en de witte wijnazijn nog in de juiste hoeveelheden terugkomen in de boodschappenlijst.
-- **`boodschappen-kerstmenu-2026-2-pers.md`** (`inkoop-planner`):
+- **Het kerstmenu** (door de chef-kok, na jouw keuze): de titel, het idee en de componenten van het tussengerecht; de zin "bijna alles kun je de dag ervoor of een paar dagen ervoor maken" en "op het laatste moment doe je maar drie dingen" (de bouillon wordt nu in de middag gemaakt); de regel "terugkerende draad: citrus in elke gang"; de tabel met gemaakte keuzes, waar staat dat het tussengerecht helemaal vooraf gemaakt kan worden.
+- **Het recept voor de paddenstoelenbouillon (twee personen)** (`sous-chef`): vervangen door een nieuw recept van dit ontwerp, met hoeveelheden, tijden en het tijdpad op de dag zelf.
+- **Het recept voor het hoofdgerecht (twee personen)** (`sous-chef`): de pepersaus (de stap met 100 ml paddenstoelenbouillon en de mise en place), de opmerking dat de saus de bouillon van het tussengerecht gebruikt, de allergenenregel over de sojasaus in de bouillon (soja zit dan alleen nog in de witte miso en eventueel de kookroom) en de tip om de saus bij te maken met "water of bouillon". Ook de volgorde "maak eerst die bouillon" vervalt.
+- **Het recept voor het voorgerecht (twee personen)** (`sous-chef`): geen inhoudelijke wijziging nodig. Controleer wel of de sojasaus en de witte wijnazijn nog in de juiste hoeveelheden terugkomen in de boodschappenlijst.
+- **De boodschappenlijst voor twee personen** (`inkoop-planner`):
   - Vervalt: gedroogde shiitake, kombu, prei, geroosterde sesamolie, de kwart citroen voor de bouillon en het deel van de zonnebloemolie voor de prei.
   - Komt erbij: champignons in een veel grotere hoeveelheid (nu staan er maar twee bij), gebakken uitjes, bieslook, extra tijm en een pak groentebouillonblokjes (vegan).
   - Planning: de bouillon staat nu bij de boodschappen voor 21 december. Dat vervalt. De champignons koop je op 23 of 24 december. Het is nu 19 december: heb je al shiitake of kombu gekocht, dan kun je die voor iets anders gebruiken.

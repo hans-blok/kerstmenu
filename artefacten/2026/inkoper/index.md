@@ -12,6 +12,9 @@ De lijsten staan op volgorde van de looproute in de winkel. Kies de lijst die bi
 <div class="agent-list" markdown>
 
 [Boodschappenlijst voor zes personen](boodschappen-kerstmenu-2026-6-pers.md)
-:   Met planning en koopdata. Drie lijsten op volgorde van de looproute: vandaag wat houdbaar is, op 23 december alles van vandaag nog eens plus de bloemkool, tijm en kip, op 24 december de rest.
+:   Met planning en koopdata, bijgewerkt op 22 december. Twee lijsten op volgorde van de looproute: op 23 december (ochtend) wat nog gekocht moet worden aan houdbaar en vers, op 24 december (ochtend) de verse kruiden, sla en waterkers. Ook de wijnen staan erop.
+
+[Al in huis voor zes personen](al-in-huis-kerstmenu-2026-6-pers.md)
+:   Wat je al in huis hebt of al gekocht hebt, en daarom niet op de boodschappenlijst staat.
 
 </div>

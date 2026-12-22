@@ -1,10 +1,15 @@
-# Lichte champignonsoep met knapperige ui en bieslook
+# Champignonsoep (zes personen)
 
 ## 1. Inleiding
 
-| Type gerecht | Korte beschrijving |
+| Onderdeel van | Korte beschrijving |
 |---|---|
-| Tussengerecht | Een klein kopje warme, fluweelzachte champignonsoep. Je bakt de champignons bruin in twee porties, laat ze een kwartier zacht koken met ui en knoflook en maalt alles glad met een staafmixer. Er is geen bouillon die moet trekken en je hoeft niets te zeven. Aan tafel krijgt het kopje iets rauws (dunne champignon), iets knapperigs (gebakken ui), iets groens (bieslook) en een scherp randje (een paar druppels azijn). Je maakt de soep in de middag van 24 december, of de avond ervoor. Het werk duurt ongeveer een uur. Op de avond warm je hem alleen op. |
+| [Champignonsoep met knapperige ui en bieslook](index.md) | Je bakt de champignons bruin in twee porties, laat ze een kwartier zacht koken met ui en knoflook en maalt alles glad met een staafmixer. Er is geen bouillon die moet trekken en je hoeft niets te zeven. Voor zes personen. Makkelijk. Ongeveer een uur in de middag van 24 december (of de avond ervoor) en ongeveer een kwartier op de avond. |
+
+**Wat je wanneer doet:**
+
+- **In de middag:** de soep maken.
+- **Op de avond:** de soep opwarmen en afmaken met room en azijn.
 
 ---
 
@@ -32,26 +37,16 @@
 
 ---
 
-??? note "3. Op de avond"
+??? note "3. Op de avond: opwarmen"
 
     ### 3.1 Mise en place
 
-    1. Zet zes bouillonkopjes of mooie theekopjes (ongeveer 150 ml) met schoteltjes en kleine lepeltjes klaar, en een pan van twee liter met deksel. Zet de kopjes tien minuten in de lage-temperatuuroven (ongeveer 80 °C) om ze voor te warmen. Staat de oven al op 90 °C voor het hoofdgerecht? Dat is ook goed.
+    1. Zet een pan van twee liter met deksel klaar.
     2. Haal de soep uit de koelkast. Heb je hem in de pan laten staan, dan kun je meteen verder.
-    3. Veeg zes champignons (samen ongeveer 120 g) schoon. Snijd ze met een scherp mes in zeer dunne plakjes van ongeveer 2 mm. Deze 120 g komen bovenop de 800 g van de middag.
-    4. Spoel 18 g verse bieslook af, dep hem droog en knip hem in stukjes van ongeveer 5 mm. Dat is ongeveer zes el. Zet hem in een schaaltje.
-    5. Doe 60 g gebakken uitjes (ongeveer zes el) in een tweede schaaltje.
-    6. Meet 100 ml vegan kookroom af. Meet 7,5 ml (½ el) witte wijnazijn af. Zet een snufje zout en de pepermolen klaar.
+    3. Meet 100 ml vegan kookroom af. Meet 7,5 ml (½ el) witte wijnazijn af. Zet een snufje zout klaar.
 
     ### 3.2 Bereiding
 
     1. **Opwarmen.** Giet de soep in de pan van twee liter en verwarm hem op middelhoog vuur, acht tot twaalf minuten, tot hij stoomt en net tegen de kook aan is. Roer vaak, anders brandt hij aan op de bodem. Laat hem niet hard koken.
     2. **Room, zuur en zout.** Zet het vuur laag en roer de kookroom (100 ml) erdoor. Verwarm één minuut mee. Zet het vuur uit en roer de witte wijnazijn (7,5 ml) erdoor. Proef. Is de soep te weinig hartig? Voeg dan een snufje zout toe. Smaakt hij nog vlak? Voeg dan nog een paar druppels azijn toe, maar niet meer dan 7,5 ml extra.
     3. **Warm houden.** Leg een deksel op de pan en zet het vuur op de laagste stand tot de gasten aan tafel zitten. Roer af en toe.
-
-    ### 3.3 Serveren
-
-    1. Haal de warme kopjes met een theedoek uit de oven en zet ze op de schoteltjes, met een klein lepeltje erbij.
-    2. Verdeel de dunne champignonplakjes (120 g) over de zes kopjes.
-    3. Schenk de hete soep erover (ongeveer 150 ml per kopje, samen 900 ml). Is er soep over, dan kunnen je gasten bijscheppen. De hitte maakt de rauwe champignon net gaar en zacht. Schenk pas in als de gasten aan tafel zitten. Schenk met een soeplepel of een kannetje, zodat je niet knoeit.
-    4. Strooi als allerlaatste de gebakken uitjes (60 g) en de bieslook (18 g) bovenop, en draai een beetje peper uit de molen. Zo blijven de uitjes knapperig. Serveer meteen.

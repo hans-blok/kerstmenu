@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scriptregister kerstmenu</title>
+<script type="application/yaml" id="frontmatter">
+type: working-material
+name: Scriptregister kerstmenu
+status: concept
+language: nl
+authoritative-form: self
+created: 2026-12-22
+last-modified: 2026-12-22
+change-summary: >
+  2026-12-22 (laatst): rij toegevoegd voor scripts/mkdocs_momentpaginas.py (MkDocs-hook, herbruikbaar, header volledig, niet gecommit). 2026-12-22 (later): optie --alle en --eigen-pagina en de VS Code-task als aanroeppunt toegevoegd aan de rij van scripts/maak_recept_pdf.py. 2026-12-22: register aangemaakt met één rij, scripts/maak_recept_pdf.py (herbruikbaar, header volledig, niet gecommit). De andere scripts onder scripts/ staan er nog niet in; zie de opmerking onder de tabel.
+</script>
+<style>
+:root { --fg: #1b1c1e; --muted: #3f4248; --line: #c2c8c8; --head: #eef2f2; --accent: #0e4a55; --warn-bg: #fff6e0; --warn-line: #e3b74a; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--fg); font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1100px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 1.7rem; margin: 0 0 4px; color: var(--accent); }
+h2 { font-size: 1.2rem; margin: 32px 0 8px; padding-bottom: 4px; border-bottom: 2px solid var(--accent); }
+p.lead { color: var(--muted); margin: 0 0 16px; }
+.note { background: var(--warn-bg); border-left: 4px solid var(--warn-line); padding: 10px 14px; margin: 16px 0; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 0.92rem; }
+th, td { text-align: left; vertical-align: top; padding: 7px 9px; border-bottom: 1px solid var(--line); }
+th { background: var(--head); font-weight: 600; }
+td:first-child { white-space: nowrap; }
+code { font: 0.86rem/1.4 ui-monospace, Consolas, monospace; }
+</style>
+</head>
+<body>
+<main>
+<h1>Scriptregister kerstmenu</h1>
+<p class="lead">Herbruikbare scripts onder <code>scripts/</code> in de werkruimte <code>kerstmenu</code>, stand 2026-12-22. Scripts in de hoofdmap en onder <code>temp/</code> horen niet in dit register. Het veld "laatst aantoonbaar uitgevoerd" vult alleen <code>register-beheerder</code> in, op basis van bestaand uitvoerbewijs.</p>
+
+<h2>1. Recepten en publicatie</h2>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Script</th><th>Doel</th><th>Soort</th><th>Aanroep</th><th>Invoer en uitvoer</th><th>Afhankelijkheden</th><th>Wijzigt</th><th>Levenscyclus</th><th>Laatst aantoonbaar uitgevoerd</th></tr>
+</thead>
+<tbody>
+<tr>
+<td><code>scripts/maak_recept_pdf.py</code></td>
+<td>Voegt de bestanden van een receptmap van de sous-chef (<code>index.md</code> en de onderdelen) samen tot één afdrukbare pdf in de opmaak van de site. Een onderdeel kan op een nieuwe pagina beginnen; het slothoofdstuk "Opmaken en serveren" wordt nooit gesplitst. Met <code>--alle</code> maakt het van elke receptmap in een sous-chef-map één pdf.</td>
+<td>CLI</td>
+<td><code>python scripts/maak_recept_pdf.py &lt;receptmap&gt; &lt;uitvoer.pdf&gt; [onderdeel.md ...] [--nieuwe-pagina onderdeel.md ...] [--eigen-pagina]</code><br><code>python scripts/maak_recept_pdf.py --alle [--eigen-pagina] &lt;sous-chef-map&gt; &lt;uitvoermap&gt;</code></td>
+<td>In: receptmap met <code>index.md</code> en onderdeelbestanden, <code>overrides/assets/fonts/</code>. Uit: een pdf, of met <code>--alle</code> een pdf per receptmap, bijvoorbeeld in <code>docs/recepten/</code>.</td>
+<td>Python 3.11+, <code>markdown</code>, Microsoft Edge of Google Chrome</td>
+<td>Alleen de uitvoerbestanden (pdf's met dezelfde naam worden overschreven) en tijdelijke bestanden in de systeemmap</td>
+<td>herbruikbaar. Aanroeppunt: VS Code-task "Recepten sous-chef naar pdf" in <code>.vscode/tasks.json</code> (niet in git)</td>
+<td>nog niet vastgelegd</td>
+</tr>
+<tr>
+<td><code>scripts/kopieer_pdfs.py</code></td>
+<td>Kopieert de recept-pdf's uit <code>docs/recepten/</code> (standaard die voor zes personen, zoals op de pagina "Pdf's" van de site) naar een andere map, standaard <code>C:\</code>.</td>
+<td>CLI</td>
+<td><code>python scripts/kopieer_pdfs.py [doelmap] [--patroon PATROON] [--bron BRONMAP] [--droog]</code></td>
+<td>In: pdf's in <code>docs/recepten/</code> die bij het patroon passen (standaard <code>*-6-pers.pdf</code>). Uit: kopieën met dezelfde naam in de doelmap.</td>
+<td>Python 3.11+ (standaardbibliotheek)</td>
+<td>Alleen de doelmap; bestaande bestanden met dezelfde naam worden overschreven</td>
+<td>herbruikbaar. Geen vaste aanroeppunten</td>
+<td>nog niet vastgelegd</td>
+</tr>
+<tr>
+<td><code>scripts/mkdocs_momentpaginas.py</code></td>
+<td>MkDocs-hook. Maakt bij het bouwen van de site van elk onderdeel van de sous-chef een pagina per moment (zoals "Pepersaus: een paar dagen ervoor"), zet links naar die pagina's op de onderdeel- en gerechtpagina's, houdt de hele-receptpagina's uit de zoekindex en zet de pdf's uit <code>docs/recepten/</code> als downloads op de site.</td>
+<td>module</td>
+<td><code>hooks:</code> in <code>mkdocs.yml</code>; draait mee met <code>python -m mkdocs build --strict</code> en <code>mkdocs serve</code></td>
+<td>In: <code>sous-chef/&lt;gerecht&gt;/&lt;onderdeel&gt;.md</code> met <code>??? note</code>-blokken, en <code>docs/recepten/&lt;gerecht&gt;.pdf</code>. Uit: virtuele pagina's <code>&lt;onderdeel&gt;--&lt;moment&gt;.md</code> en <code>sous-chef/pdf/&lt;gerecht&gt;.pdf</code> in de gebouwde site.</td>
+<td>Python 3.11+, mkdocs 1.6</td>
+<td>Geen bestanden op schijf; alleen de gebouwde site</td>
+<td>herbruikbaar. Aanroeppunten: <code>mkdocs.yml</code>, <code>.github/workflows/pages.yml</code></td>
+<td>nog niet vastgelegd</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="note">
+<strong>Opmerkingen.</strong>
+<ul>
+<li><code>scripts/mkdocs_momentpaginas.py</code> is niet gecommit. Herkomst: 2026-12-22, op verzoek van de gebruiker, volgens het plan in <code>temp/claude-plans/</code>.</li>
+<li><code>scripts/maak_recept_pdf.py</code> is niet gecommit. Herkomst: 2026-12-22, op verzoek van de gebruiker; eerst werkmateriaal in <code>temp/</code>, daarna verplaatst naar <code>scripts/</code>.</li>
+<li><code>scripts/convert_to_pdf.py</code> overlapt in doel, maar is niet bruikbaar voor recepten: het staat vast op <code>menu/boodschappen-voorgerecht-oefenen.md</code>, het vraagt <code>weasyprint</code> (niet geïnstalleerd) en het heeft geen metadataheader. Of het weg kan, is aan de gebruiker.</li>
+<li>De andere scripts onder <code>scripts/</code> (<code>chef-kok.py</code>, <code>create-agent.py</code>, <code>init-workspace.py</code>, <code>inkoop-planner.py</code>, <code>menukaart-schrijver.py</code>, <code>publisher.py</code>, <code>sous-chef.py</code>, <code>wine-pairing-curator.py</code>) staan nog niet in dit register en zijn niet gecontroleerd. <code>register-beheerder</code> kan ze opnemen.</li>
+</ul>
+</div>
+</main>
+</body>
+</html>

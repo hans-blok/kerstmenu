@@ -647,9 +647,9 @@ summary:focus-visible,
   .md-typeset .matrix__tegel::before { content: none !important; }
 }
 
-/* Oefenpagina: twee kolommen (zondag, maandag) in plaats van vier */
-.md-typeset .matrix--oefenen > :nth-child(3n + 2).matrix__tegel::before { content: "Zondag"; }
-.md-typeset .matrix--oefenen > :nth-child(3n).matrix__tegel::before { content: "Maandag"; }
+/* Oefenpagina: twee kolommen (voorbereiden, koken en opmaken) in plaats van vier */
+.md-typeset .matrix--oefenen > :nth-child(3n + 2).matrix__tegel::before { content: "Voorbereiden"; }
+.md-typeset .matrix--oefenen > :nth-child(3n).matrix__tegel::before { content: "Koken en opmaken"; }
 @media screen and (min-width: 60em) {
   .md-typeset .matrix--oefenen {
     grid-template-columns: 10em repeat(2, minmax(0, 1fr));

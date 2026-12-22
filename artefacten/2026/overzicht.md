@@ -7,19 +7,19 @@ hide:
 
 # Kerstmenu 2026 { .tegel }
 
-Drie gangen, helemaal plantaardig. De recepten hieronder zijn voor zes personen. Oefenen met het hoofdgerecht voor twee personen kan op de pagina Oefenen. Je begint koud en fris, daarna komt een klein kopje warmte en je eindigt met een stevig hoofdgerecht. Bijna alles maak je vooraf. Zo kook je op de avond zelf rustig en met plezier.
+Drie gangen, helemaal plantaardig. De recepten hieronder zijn voor zes personen. Je begint koud en fris, daarna komt een klein kopje warmte en je eindigt met een stevig hoofdgerecht. Bijna alles maak je vooraf. Zo kook je op de avond zelf rustig en met plezier.
 
 ## De gangen
 
 <div class="agent-list" markdown>
 
-[Voorgerecht](sous-chef/recept-voorgerecht-kip-mandarijncocktail-6-pers.md)
+[Voorgerecht](sous-chef/voorgerecht-kip-mandarijncocktail-6-pers/index.md)
 :   **Kip-mandarijncocktail, opnieuw bekeken.** Een retroglas met sla, vegan kip, mandarijn en een frisse kerriesaus. Romig, fris-zoet en krokant.
 
-[Tussengerecht](sous-chef/recept-tussengerecht-champignonsoep-6-pers.md)
+[Tussengerecht](sous-chef/tussengerecht-champignonsoep-6-pers/index.md)
 :   **Lichte champignonsoep met knapperige ui en bieslook.** Een klein kopje warme, gladde soep van bruin gebakken champignons. Licht, warm en aards. Je maakt hem in de middag van het diner zelf, in ongeveer een uur.
 
-[Hoofdgerecht](sous-chef/recept-hoofdgerecht-bloemkoolsteak-au-poivre-6-pers.md)
+[Hoofdgerecht](sous-chef/hoofdgerecht-bloemkoolsteak-au-poivre-6-pers/index.md)
 :   **Bloemkoolsteak au poivre met zijdezachte puree.** Een dikke plak bloemkool als kerstbiefstuk, met pepersaus, hazelnoot en frisse waterkers.
 
 </div>

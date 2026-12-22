@@ -90,7 +90,7 @@ De bloemkool die jullie laatst aten, maar dan als echte kerstbiefstuk. Een dikke
 | Rol | Component | Techniek en eindpunt |
 |---|---|---|
 | **Warm / hartig** | Bloemkoolsteak. Romige pepersaus van groene peperkorrels, sjalot, cognac en vegan kookroom, met een beetje witte miso voor diepte | Zie de techniek hieronder. De saus moet romig zijn, scherp van de peper en net niet te dik. |
-| **Krokant** | Gremolata van geroosterde hazelnoten, peterselie, citroenrasp en knoflook. De buitenste blaadjes van de bloemkool, geroosterd | Gremolata is een grof gehakt mengsel dat je over het gerecht strooit. De blaadjes rooster je tot de randen krokant en bruin zijn. |
+| **Krokant** | Gremolata van geroosterde hazelnoten, peterselie, citroenrasp en knoflook | Gremolata is een grof gehakt mengsel dat je over het gerecht strooit. De hazelnoten geven de crunch. |
 | **Zuur** | Kappertjes in de bruine boter. De citroenrasp in de gremolata. Granaatappelpitjes bij de bietjes | De kappertjes bak je even mee in de vegan boter waarmee je de bloemkool begiet. De pitjes haal je los uit de granaatappel en ze blijven rauw. Ze knappen tussen je tanden en geven een frisse, licht zure steek. |
 | **Zoet / aards (nieuw)** | Geglaceerde bietjes | Gaar de bietjes zacht in de oven of garingsoven. Glaceer ze daarna kort in een pan met een scheutje azijn en een beetje zoet, tot ze glanzen en een lichte, plakkerige laag hebben. Ze moeten zacht zijn, maar nog netjes in vorm. |
 | **Groen / bitter** | Waterkers met een beetje olijfolie en citroen | Rauw, pittig en fris. Het snijdt door de room en de boter heen. De waterkers komt samen met de bietjes en de granaatappel op het bord. |
@@ -116,7 +116,7 @@ Wil je toch liever gebakken aardappeltjes? Kies dan krieltjes die je de dag ervo
 
 ### Op het bord
 
-Een lepel puree en daar half tegenaan de bloemkoolsteak. De pepersaus giet je ernaast of serveer je apart in een kannetje, zodat de korst knapperig blijft. Daarop de gremolata en de krokante blaadjes. Ernaast de glanzende bietjes, met de granaatappelpitjes erover en een toef waterkers erbovenop. Zo ligt het rood van de bietjes en de granaatappel tegen het bruin van de steak en het wit van de puree.
+Een lepel puree en daar half tegenaan de bloemkoolsteak. De pepersaus giet je ernaast of serveer je apart in een kannetje, zodat de korst knapperig blijft. Daarop de gremolata. Ernaast de glanzende bietjes, met de granaatappelpitjes erover en een toef waterkers erbovenop. Zo ligt het rood van de bietjes en de granaatappel tegen het bruin van de steak en het wit van de puree.
 
 ### Vooraf klaarzetten
 

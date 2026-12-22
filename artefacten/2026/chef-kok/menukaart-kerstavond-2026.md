@@ -27,7 +27,7 @@ Een dikke plak bloemkool als kerstbiefstuk, met zijdezachte puree, pepersaus en 
 
 ## Dessert
 
-**A surprise d'An**  
+**Une surprise d'An**  
 Een zoete verrassing om de avond mee af te sluiten. Meer verklappen we niet.
 
 </div>
